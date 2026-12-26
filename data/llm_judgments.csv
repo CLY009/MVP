@@ -1,0 +1,1001 @@
+Target,Run,Method,Option,Decision,Priority score,Confidence level
+HtmlRAG,0,MVP,embedding_temperature,Repair,2,0.82
+HtmlRAG,0,MVP,embedding_repeat_penalty,Repair,2,0.82
+HtmlRAG,0,MVP,embedding_top_k,Repair,2,0.88
+HtmlRAG,0,MVP,embedding_num_ctx,Repair,4,0.9
+HtmlRAG,0,MVP,CHUNK_SIZE,Repair,4,0.95
+HtmlRAG,0,MVP,CHUNK_OVERLAP,Repair,3,0.93
+HtmlRAG,0,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.91
+HtmlRAG,0,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.92
+HtmlRAG,0,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.95
+HtmlRAG,0,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,0,MVP,chat_repeat_penalty,Repair,3,0.9
+HtmlRAG,0,MVP,chat_temperature,Repair,3,0.91
+HtmlRAG,0,MVP,chat_num_ctx,Repair,4,0.95
+HtmlRAG,0,MVP,chat_top_k,Repair,3,0.92
+HtmlRAG,0,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,0,w/o prior,embedding_top_k,Repair,2,0.94
+HtmlRAG,0,w/o prior,chat_temperature,Repair,3,0.95
+HtmlRAG,0,w/o prior,chat_repeat_penalty,Repair,3,0.95
+HtmlRAG,0,w/o prior,chat_num_ctx,Repair,4,0.96
+HtmlRAG,0,w/o prior,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,0,w/o prior,CHUNK_OVERLAP,Repair,3,0.94
+HtmlRAG,0,w/o prior,embedding_num_ctx,Repair,4,0.92
+HtmlRAG,0,w/o prior,CHUNK_SIZE,Repair,4,0.97
+HtmlRAG,0,w/o prior,embedding_repeat_penalty,Repair,2,0.85
+HtmlRAG,0,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.94
+HtmlRAG,0,w/o prior,embedding_temperature,Repair,2,0.86
+HtmlRAG,0,w/o prior,chat_top_k,Repair,3,0.95
+HtmlRAG,0,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.97
+HtmlRAG,0,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,4,0.94
+HtmlRAG,0,w/o prior,MAX_NODE_WORDS_EMBED,Repair,3,0.96
+HtmlRAG,1,MVP,embedding_temperature,Repair,2,0.78
+HtmlRAG,1,MVP,embedding_repeat_penalty,Repair,2,0.78
+HtmlRAG,1,MVP,embedding_top_k,Repair,2,0.84
+HtmlRAG,1,MVP,embedding_num_ctx,Repair,4,0.91
+HtmlRAG,1,MVP,CHUNK_SIZE,Repair,4,0.95
+HtmlRAG,1,MVP,CHUNK_OVERLAP,Repair,3,0.93
+HtmlRAG,1,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,4,0.91
+HtmlRAG,1,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.92
+HtmlRAG,1,MVP,MAX_NODE_WORDS_GEN,Repair,3,0.95
+HtmlRAG,1,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,1,MVP,chat_repeat_penalty,Repair,3,0.91
+HtmlRAG,1,MVP,chat_temperature,Repair,3,0.93
+HtmlRAG,1,MVP,chat_num_ctx,Repair,4,0.96
+HtmlRAG,1,MVP,chat_top_k,Repair,3,0.94
+HtmlRAG,1,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,1,w/o prior,chat_temperature,Repair,3,0.91
+HtmlRAG,1,w/o prior,embedding_temperature,Repair,2,0.79
+HtmlRAG,1,w/o prior,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,1,w/o prior,embedding_num_ctx,Repair,4,0.9
+HtmlRAG,1,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.96
+HtmlRAG,1,w/o prior,chat_repeat_penalty,Repair,3,0.92
+HtmlRAG,1,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,4,0.93
+HtmlRAG,1,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,1,w/o prior,embedding_top_k,Repair,2,0.84
+HtmlRAG,1,w/o prior,chat_num_ctx,Repair,4,0.96
+HtmlRAG,1,w/o prior,CHUNK_SIZE,Repair,4,0.96
+HtmlRAG,1,w/o prior,chat_top_k,Repair,3,0.88
+HtmlRAG,1,w/o prior,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,1,w/o prior,CHUNK_OVERLAP,Repair,3,0.92
+HtmlRAG,1,w/o prior,MAX_NODE_WORDS_EMBED,Repair,4,0.96
+HtmlRAG,2,MVP,embedding_temperature,Repair,2,0.8
+HtmlRAG,2,MVP,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,2,MVP,embedding_top_k,Repair,2,0.87
+HtmlRAG,2,MVP,embedding_num_ctx,Repair,4,0.91
+HtmlRAG,2,MVP,CHUNK_SIZE,Repair,4,0.96
+HtmlRAG,2,MVP,CHUNK_OVERLAP,Repair,3,0.94
+HtmlRAG,2,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,4,0.9
+HtmlRAG,2,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.93
+HtmlRAG,2,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.95
+HtmlRAG,2,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,2,MVP,chat_repeat_penalty,Repair,3,0.87
+HtmlRAG,2,MVP,chat_temperature,Repair,3,0.88
+HtmlRAG,2,MVP,chat_num_ctx,Repair,4,0.96
+HtmlRAG,2,MVP,chat_top_k,Retain,,0.9
+HtmlRAG,2,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,2,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,4,0.94
+HtmlRAG,2,w/o prior,chat_top_k,Repair,3,0.97
+HtmlRAG,2,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.97
+HtmlRAG,2,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,5,0.96
+HtmlRAG,2,w/o prior,embedding_num_ctx,Retain,,0.89
+HtmlRAG,2,w/o prior,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,2,w/o prior,embedding_top_k,Repair,2,0.86
+HtmlRAG,2,w/o prior,CHUNK_SIZE,Repair,4,0.97
+HtmlRAG,2,w/o prior,chat_temperature,Retain,,0.92
+HtmlRAG,2,w/o prior,embedding_repeat_penalty,Repair,2,0.82
+HtmlRAG,2,w/o prior,embedding_temperature,Repair,2,0.84
+HtmlRAG,2,w/o prior,chat_repeat_penalty,Repair,2,0.92
+HtmlRAG,2,w/o prior,CHUNK_OVERLAP,Repair,3,0.96
+HtmlRAG,2,w/o prior,chat_num_ctx,Repair,4,0.97
+HtmlRAG,2,w/o prior,MAX_NODE_WORDS_EMBED,Repair,4,0.97
+HtmlRAG,3,MVP,embedding_temperature,Repair,2,0.8
+HtmlRAG,3,MVP,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,3,MVP,embedding_top_k,Repair,2,0.85
+HtmlRAG,3,MVP,embedding_num_ctx,Repair,4,0.9
+HtmlRAG,3,MVP,CHUNK_SIZE,Repair,4,0.95
+HtmlRAG,3,MVP,CHUNK_OVERLAP,Repair,3,0.93
+HtmlRAG,3,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.91
+HtmlRAG,3,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.92
+HtmlRAG,3,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.94
+HtmlRAG,3,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,3,MVP,chat_repeat_penalty,Repair,3,0.91
+HtmlRAG,3,MVP,chat_temperature,Repair,3,0.93
+HtmlRAG,3,MVP,chat_num_ctx,Repair,4,0.95
+HtmlRAG,3,MVP,chat_top_k,Repair,3,0.94
+HtmlRAG,3,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,3,w/o prior,chat_temperature,Repair,3,0.94
+HtmlRAG,3,w/o prior,chat_top_k,Repair,3,0.95
+HtmlRAG,3,w/o prior,CHUNK_OVERLAP,Repair,3,0.94
+HtmlRAG,3,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.92
+HtmlRAG,3,w/o prior,MAX_NODE_WORDS_EMBED,Repair,3,0.92
+HtmlRAG,3,w/o prior,CHUNK_SIZE,Repair,4,0.95
+HtmlRAG,3,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.96
+HtmlRAG,3,w/o prior,chat_repeat_penalty,Repair,3,0.93
+HtmlRAG,3,w/o prior,embedding_temperature,Repair,2,0.76
+HtmlRAG,3,w/o prior,embedding_num_ctx,Repair,4,0.88
+HtmlRAG,3,w/o prior,embedding_top_k,Repair,2,0.8
+HtmlRAG,3,w/o prior,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,3,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,3,w/o prior,chat_num_ctx,Repair,4,0.96
+HtmlRAG,3,w/o prior,embedding_repeat_penalty,Retain,,0.77
+HtmlRAG,4,MVP,embedding_temperature,Repair,2,0.79
+HtmlRAG,4,MVP,embedding_repeat_penalty,Repair,2,0.79
+HtmlRAG,4,MVP,embedding_top_k,Repair,2,0.86
+HtmlRAG,4,MVP,embedding_num_ctx,Repair,4,0.9
+HtmlRAG,4,MVP,CHUNK_SIZE,Repair,4,0.94
+HtmlRAG,4,MVP,CHUNK_OVERLAP,Repair,3,0.92
+HtmlRAG,4,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.92
+HtmlRAG,4,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.9
+HtmlRAG,4,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.94
+HtmlRAG,4,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.95
+HtmlRAG,4,MVP,chat_repeat_penalty,Repair,3,0.88
+HtmlRAG,4,MVP,chat_temperature,Repair,3,0.89
+HtmlRAG,4,MVP,chat_num_ctx,Repair,4,0.95
+HtmlRAG,4,MVP,chat_top_k,Repair,3,0.92
+HtmlRAG,4,MVP,RETRIEVER_K,Repair,4,0.96
+HtmlRAG,4,w/o prior,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,4,w/o prior,embedding_top_k,Repair,2,0.86
+HtmlRAG,4,w/o prior,chat_temperature,Repair,3,0.92
+HtmlRAG,4,w/o prior,CHUNK_OVERLAP,Repair,3,0.95
+HtmlRAG,4,w/o prior,embedding_temperature,Repair,2,0.82
+HtmlRAG,4,w/o prior,chat_top_k,Repair,3,0.94
+HtmlRAG,4,w/o prior,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,4,w/o prior,chat_repeat_penalty,Repair,3,0.93
+HtmlRAG,4,w/o prior,MAX_NODE_WORDS_GEN,Repair,2,0.96
+HtmlRAG,4,w/o prior,MAX_NODE_WORDS_EMBED,Repair,3,0.95
+HtmlRAG,4,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.97
+HtmlRAG,4,w/o prior,embedding_num_ctx,Repair,4,0.89
+HtmlRAG,4,w/o prior,CHUNK_SIZE,Repair,4,0.97
+HtmlRAG,4,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.93
+HtmlRAG,4,w/o prior,chat_num_ctx,Repair,4,0.97
+HtmlRAG,5,MVP,embedding_temperature,Repair,2,0.8
+HtmlRAG,5,MVP,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,5,MVP,embedding_top_k,Repair,2,0.88
+HtmlRAG,5,MVP,embedding_num_ctx,Repair,4,0.9
+HtmlRAG,5,MVP,CHUNK_SIZE,Repair,4,0.95
+HtmlRAG,5,MVP,CHUNK_OVERLAP,Repair,3,0.93
+HtmlRAG,5,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.91
+HtmlRAG,5,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.93
+HtmlRAG,5,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.95
+HtmlRAG,5,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,5,MVP,chat_repeat_penalty,Retain,,0.89
+HtmlRAG,5,MVP,chat_temperature,Retain,,0.89
+HtmlRAG,5,MVP,chat_num_ctx,Repair,4,0.95
+HtmlRAG,5,MVP,chat_top_k,Retain,,0.92
+HtmlRAG,5,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,5,w/o prior,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,5,w/o prior,embedding_top_k,Repair,2,0.85
+HtmlRAG,5,w/o prior,chat_temperature,Repair,3,0.91
+HtmlRAG,5,w/o prior,CHUNK_OVERLAP,Repair,3,0.94
+HtmlRAG,5,w/o prior,embedding_temperature,Repair,2,0.81
+HtmlRAG,5,w/o prior,chat_top_k,Repair,3,0.93
+HtmlRAG,5,w/o prior,RETRIEVER_K,Repair,4,0.96
+HtmlRAG,5,w/o prior,chat_repeat_penalty,Repair,3,0.92
+HtmlRAG,5,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.95
+HtmlRAG,5,w/o prior,MAX_NODE_WORDS_EMBED,Repair,3,0.94
+HtmlRAG,5,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,5,w/o prior,embedding_num_ctx,Repair,4,0.88
+HtmlRAG,5,w/o prior,CHUNK_SIZE,Repair,4,0.96
+HtmlRAG,5,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.91
+HtmlRAG,5,w/o prior,chat_num_ctx,Repair,4,0.96
+HtmlRAG,6,MVP,embedding_temperature,Repair,2,0.8
+HtmlRAG,6,MVP,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,6,MVP,embedding_top_k,Repair,2,0.86
+HtmlRAG,6,MVP,embedding_num_ctx,Repair,4,0.9
+HtmlRAG,6,MVP,CHUNK_SIZE,Repair,4,0.95
+HtmlRAG,6,MVP,CHUNK_OVERLAP,Repair,3,0.93
+HtmlRAG,6,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.91
+HtmlRAG,6,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.94
+HtmlRAG,6,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.95
+HtmlRAG,6,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,6,MVP,chat_repeat_penalty,Repair,3,0.91
+HtmlRAG,6,MVP,chat_temperature,Repair,3,0.91
+HtmlRAG,6,MVP,chat_num_ctx,Repair,4,0.96
+HtmlRAG,6,MVP,chat_top_k,Repair,3,0.87
+HtmlRAG,6,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,6,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.93
+HtmlRAG,6,w/o prior,chat_top_k,Repair,3,0.96
+HtmlRAG,6,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.97
+HtmlRAG,6,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,6,w/o prior,embedding_num_ctx,Retain,,0.88
+HtmlRAG,6,w/o prior,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,6,w/o prior,embedding_top_k,Repair,2,0.87
+HtmlRAG,6,w/o prior,CHUNK_SIZE,Repair,4,0.96
+HtmlRAG,6,w/o prior,chat_temperature,Retain,,0.9
+HtmlRAG,6,w/o prior,embedding_repeat_penalty,Retain,,0.76
+HtmlRAG,6,w/o prior,embedding_temperature,Retain,,0.78
+HtmlRAG,6,w/o prior,chat_repeat_penalty,Retain,,0.9
+HtmlRAG,6,w/o prior,CHUNK_OVERLAP,Repair,3,0.95
+HtmlRAG,6,w/o prior,chat_num_ctx,Repair,4,0.97
+HtmlRAG,6,w/o prior,MAX_NODE_WORDS_EMBED,Repair,4,0.97
+HtmlRAG,7,MVP,embedding_temperature,Repair,2,0.8
+HtmlRAG,7,MVP,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,7,MVP,embedding_top_k,Repair,2,0.88
+HtmlRAG,7,MVP,embedding_num_ctx,Repair,4,0.9
+HtmlRAG,7,MVP,CHUNK_SIZE,Repair,4,0.95
+HtmlRAG,7,MVP,CHUNK_OVERLAP,Repair,3,0.93
+HtmlRAG,7,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.9
+HtmlRAG,7,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.93
+HtmlRAG,7,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.95
+HtmlRAG,7,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,7,MVP,chat_repeat_penalty,Repair,3,0.87
+HtmlRAG,7,MVP,chat_temperature,Repair,3,0.9
+HtmlRAG,7,MVP,chat_num_ctx,Repair,4,0.95
+HtmlRAG,7,MVP,chat_top_k,Repair,3,0.92
+HtmlRAG,7,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,7,w/o prior,embedding_repeat_penalty,Repair,2,0.88
+HtmlRAG,7,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.94
+HtmlRAG,7,w/o prior,CHUNK_SIZE,Retain,,0.94
+HtmlRAG,7,w/o prior,embedding_num_ctx,Retain,,0.89
+HtmlRAG,7,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.95
+HtmlRAG,7,w/o prior,chat_temperature,Repair,3,0.92
+HtmlRAG,7,w/o prior,MAX_NODE_WORDS_EMBED,Repair,4,0.92
+HtmlRAG,7,w/o prior,CHUNK_OVERLAP,Repair,3,0.9
+HtmlRAG,7,w/o prior,chat_repeat_penalty,Repair,3,0.9
+HtmlRAG,7,w/o prior,embedding_temperature,Retain,,0.78
+HtmlRAG,7,w/o prior,chat_num_ctx,Repair,4,0.95
+HtmlRAG,7,w/o prior,embedding_top_k,Retain,,0.87
+HtmlRAG,7,w/o prior,RETRIEVER_K,Repair,4,0.96
+HtmlRAG,7,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.94
+HtmlRAG,7,w/o prior,chat_top_k,Repair,3,0.9
+HtmlRAG,8,MVP,embedding_temperature,Repair,2,0.8
+HtmlRAG,8,MVP,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,8,MVP,embedding_top_k,Repair,2,0.88
+HtmlRAG,8,MVP,embedding_num_ctx,Repair,4,0.91
+HtmlRAG,8,MVP,CHUNK_SIZE,Repair,4,0.96
+HtmlRAG,8,MVP,CHUNK_OVERLAP,Repair,3,0.94
+HtmlRAG,8,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.92
+HtmlRAG,8,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.93
+HtmlRAG,8,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.96
+HtmlRAG,8,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,8,MVP,chat_repeat_penalty,Repair,3,0.88
+HtmlRAG,8,MVP,chat_temperature,Repair,3,0.9
+HtmlRAG,8,MVP,chat_num_ctx,Repair,4,0.96
+HtmlRAG,8,MVP,chat_top_k,Repair,3,0.91
+HtmlRAG,8,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,8,w/o prior,chat_temperature,Repair,3,0.94
+HtmlRAG,8,w/o prior,embedding_temperature,Repair,2,0.8
+HtmlRAG,8,w/o prior,embedding_repeat_penalty,Repair,2,0.8
+HtmlRAG,8,w/o prior,embedding_num_ctx,Repair,4,0.91
+HtmlRAG,8,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.96
+HtmlRAG,8,w/o prior,chat_repeat_penalty,Repair,3,0.94
+HtmlRAG,8,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,4,0.93
+HtmlRAG,8,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Repair,5,0.97
+HtmlRAG,8,w/o prior,embedding_top_k,Repair,2,0.87
+HtmlRAG,8,w/o prior,chat_num_ctx,Repair,4,0.96
+HtmlRAG,8,w/o prior,CHUNK_SIZE,Repair,4,0.96
+HtmlRAG,8,w/o prior,chat_top_k,Repair,3,0.92
+HtmlRAG,8,w/o prior,RETRIEVER_K,Repair,4,0.98
+HtmlRAG,8,w/o prior,CHUNK_OVERLAP,Repair,3,0.94
+HtmlRAG,8,w/o prior,MAX_NODE_WORDS_EMBED,Repair,4,0.97
+HtmlRAG,9,MVP,embedding_temperature,Repair,2,0.79
+HtmlRAG,9,MVP,embedding_repeat_penalty,Repair,2,0.79
+HtmlRAG,9,MVP,embedding_top_k,Repair,2,0.86
+HtmlRAG,9,MVP,embedding_num_ctx,Repair,4,0.9
+HtmlRAG,9,MVP,CHUNK_SIZE,Repair,4,0.95
+HtmlRAG,9,MVP,CHUNK_OVERLAP,Repair,3,0.92
+HtmlRAG,9,MVP,MAX_CONTEXT_WINDOW_GEN,Repair,3,0.91
+HtmlRAG,9,MVP,MAX_NODE_WORDS_EMBED,Repair,3,0.92
+HtmlRAG,9,MVP,MAX_NODE_WORDS_GEN,Repair,2,0.95
+HtmlRAG,9,MVP,MAX_CONTEXT_WINDOW_EMBED,Repair,4,0.96
+HtmlRAG,9,MVP,chat_repeat_penalty,Repair,3,0.86
+HtmlRAG,9,MVP,chat_temperature,Repair,3,0.87
+HtmlRAG,9,MVP,chat_num_ctx,Repair,4,0.96
+HtmlRAG,9,MVP,chat_top_k,Repair,3,0.9
+HtmlRAG,9,MVP,RETRIEVER_K,Repair,4,0.97
+HtmlRAG,9,w/o prior,embedding_num_ctx,Retain,,0.92
+HtmlRAG,9,w/o prior,MAX_CONTEXT_WINDOW_EMBED,Retain,,0.95
+HtmlRAG,9,w/o prior,CHUNK_OVERLAP,Repair,3,0.94
+HtmlRAG,9,w/o prior,MAX_NODE_WORDS_EMBED,Repair,3,0.9
+HtmlRAG,9,w/o prior,embedding_top_k,Repair,2,0.86
+HtmlRAG,9,w/o prior,RETRIEVER_K,Repair,4,0.96
+HtmlRAG,9,w/o prior,embedding_temperature,Repair,2,0.83
+HtmlRAG,9,w/o prior,chat_num_ctx,Repair,4,0.96
+HtmlRAG,9,w/o prior,MAX_NODE_WORDS_GEN,Repair,3,0.94
+HtmlRAG,9,w/o prior,chat_temperature,Retain,,0.9
+HtmlRAG,9,w/o prior,CHUNK_SIZE,Repair,4,0.96
+HtmlRAG,9,w/o prior,MAX_CONTEXT_WINDOW_GEN,Repair,4,0.91
+HtmlRAG,9,w/o prior,chat_top_k,Repair,3,0.88
+HtmlRAG,9,w/o prior,chat_repeat_penalty,Retain,,0.88
+HtmlRAG,9,w/o prior,embedding_repeat_penalty,Retain,,0.79
+NaiveRAG,0,MVP,embedding_top_k,Repair,2,0.86
+NaiveRAG,0,MVP,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,0,MVP,embedding_num_ctx,Repair,4,0.93
+NaiveRAG,0,MVP,embedding_temperature,Repair,2,0.87
+NaiveRAG,0,MVP,Database_type,Repair,5,0.97
+NaiveRAG,0,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,0,MVP,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,0,MVP,chat_temperature,Repair,3,0.92
+NaiveRAG,0,MVP,chat_repeat_penalty,Repair,3,0.93
+NaiveRAG,0,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,0,MVP,chat_top_k,Repair,3,0.93
+NaiveRAG,0,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,0,w/o prior,embedding_num_ctx,Retain,,0.93
+NaiveRAG,0,w/o prior,embedding_top_k,Repair,2,0.78
+NaiveRAG,0,w/o prior,chat_repeat_penalty,Repair,3,0.91
+NaiveRAG,0,w/o prior,chat_temperature,Repair,3,0.91
+NaiveRAG,0,w/o prior,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,0,w/o prior,CHUNK_SIZE,Repair,4,0.94
+NaiveRAG,0,w/o prior,embedding_temperature,Repair,2,0.77
+NaiveRAG,0,w/o prior,Database_type,Repair,5,0.96
+NaiveRAG,0,w/o prior,embedding_repeat_penalty,Repair,2,0.79
+NaiveRAG,0,w/o prior,RETRIEVER_K,Repair,4,0.96
+NaiveRAG,0,w/o prior,chat_num_ctx,Repair,4,0.95
+NaiveRAG,0,w/o prior,chat_top_k,Repair,3,0.88
+NaiveRAG,1,MVP,embedding_top_k,Repair,2,0.84
+NaiveRAG,1,MVP,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,1,MVP,embedding_num_ctx,Repair,4,0.93
+NaiveRAG,1,MVP,embedding_temperature,Repair,2,0.88
+NaiveRAG,1,MVP,Database_type,Repair,5,0.97
+NaiveRAG,1,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,1,MVP,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,1,MVP,chat_temperature,Repair,3,0.92
+NaiveRAG,1,MVP,chat_repeat_penalty,Repair,3,0.91
+NaiveRAG,1,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,1,MVP,chat_top_k,Repair,3,0.92
+NaiveRAG,1,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,1,w/o prior,embedding_top_k,Repair,2,0.82
+NaiveRAG,1,w/o prior,RETRIEVER_K,Retain,,0.95
+NaiveRAG,1,w/o prior,embedding_repeat_penalty,Repair,2,0.9
+NaiveRAG,1,w/o prior,embedding_temperature,Repair,2,0.86
+NaiveRAG,1,w/o prior,chat_repeat_penalty,Repair,3,0.93
+NaiveRAG,1,w/o prior,embedding_num_ctx,Repair,4,0.92
+NaiveRAG,1,w/o prior,chat_temperature,Repair,3,0.92
+NaiveRAG,1,w/o prior,Database_type,Repair,5,0.97
+NaiveRAG,1,w/o prior,chat_num_ctx,Repair,4,0.95
+NaiveRAG,1,w/o prior,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,1,w/o prior,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,1,w/o prior,chat_top_k,Repair,3,0.93
+NaiveRAG,2,MVP,embedding_top_k,Repair,2,0.8
+NaiveRAG,2,MVP,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,2,MVP,embedding_num_ctx,Repair,4,0.92
+NaiveRAG,2,MVP,embedding_temperature,Repair,2,0.88
+NaiveRAG,2,MVP,Database_type,Repair,5,0.97
+NaiveRAG,2,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,2,MVP,CHUNK_OVERLAP,Repair,4,0.93
+NaiveRAG,2,MVP,chat_temperature,Repair,3,0.91
+NaiveRAG,2,MVP,chat_repeat_penalty,Repair,3,0.9
+NaiveRAG,2,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,2,MVP,chat_top_k,Repair,3,0.91
+NaiveRAG,2,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,2,w/o prior,chat_num_ctx,Retain,,0.95
+NaiveRAG,2,w/o prior,embedding_temperature,Repair,2,0.83
+NaiveRAG,2,w/o prior,CHUNK_OVERLAP,Repair,4,0.93
+NaiveRAG,2,w/o prior,embedding_num_ctx,Repair,4,0.91
+NaiveRAG,2,w/o prior,Database_type,Repair,5,0.96
+NaiveRAG,2,w/o prior,embedding_top_k,Repair,2,0.75
+NaiveRAG,2,w/o prior,embedding_repeat_penalty,Repair,2,0.84
+NaiveRAG,2,w/o prior,RETRIEVER_K,Repair,4,0.96
+NaiveRAG,2,w/o prior,chat_repeat_penalty,Repair,3,0.9
+NaiveRAG,2,w/o prior,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,2,w/o prior,chat_temperature,Repair,3,0.91
+NaiveRAG,2,w/o prior,chat_top_k,Repair,3,0.88
+NaiveRAG,3,MVP,embedding_top_k,Repair,2,0.84
+NaiveRAG,3,MVP,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,3,MVP,embedding_num_ctx,Repair,4,0.92
+NaiveRAG,3,MVP,embedding_temperature,Repair,2,0.88
+NaiveRAG,3,MVP,Database_type,Repair,5,0.97
+NaiveRAG,3,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,3,MVP,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,3,MVP,chat_temperature,Repair,3,0.91
+NaiveRAG,3,MVP,chat_repeat_penalty,Repair,3,0.91
+NaiveRAG,3,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,3,MVP,chat_top_k,Repair,3,0.91
+NaiveRAG,3,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,3,w/o prior,embedding_top_k,Repair,2,0.8
+NaiveRAG,3,w/o prior,chat_num_ctx,Retain,,0.93
+NaiveRAG,3,w/o prior,CHUNK_SIZE,Retain,,0.94
+NaiveRAG,3,w/o prior,chat_top_k,Repair,3,0.92
+NaiveRAG,3,w/o prior,Database_type,Repair,5,0.96
+NaiveRAG,3,w/o prior,chat_repeat_penalty,Repair,2,0.93
+NaiveRAG,3,w/o prior,RETRIEVER_K,Repair,4,0.96
+NaiveRAG,3,w/o prior,embedding_temperature,Repair,2,0.78
+NaiveRAG,3,w/o prior,embedding_num_ctx,Repair,4,0.91
+NaiveRAG,3,w/o prior,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,3,w/o prior,chat_temperature,Repair,3,0.92
+NaiveRAG,3,w/o prior,embedding_repeat_penalty,Retain,,0.8
+NaiveRAG,4,MVP,embedding_top_k,Repair,2,0.82
+NaiveRAG,4,MVP,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,4,MVP,embedding_num_ctx,Repair,4,0.93
+NaiveRAG,4,MVP,embedding_temperature,Repair,2,0.86
+NaiveRAG,4,MVP,Database_type,Repair,5,0.97
+NaiveRAG,4,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,4,MVP,CHUNK_OVERLAP,Repair,3,0.93
+NaiveRAG,4,MVP,chat_temperature,Repair,3,0.91
+NaiveRAG,4,MVP,chat_repeat_penalty,Repair,3,0.91
+NaiveRAG,4,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,4,MVP,chat_top_k,Repair,3,0.92
+NaiveRAG,4,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,4,w/o prior,embedding_repeat_penalty,Repair,2,0.84
+NaiveRAG,4,w/o prior,embedding_num_ctx,Retain,,0.9
+NaiveRAG,4,w/o prior,embedding_top_k,Repair,2,0.78
+NaiveRAG,4,w/o prior,CHUNK_SIZE,Repair,4,0.95
+NaiveRAG,4,w/o prior,RETRIEVER_K,Repair,4,0.95
+NaiveRAG,4,w/o prior,chat_num_ctx,Repair,4,0.93
+NaiveRAG,4,w/o prior,CHUNK_OVERLAP,Repair,4,0.93
+NaiveRAG,4,w/o prior,chat_repeat_penalty,Retain,,0.88
+NaiveRAG,4,w/o prior,chat_top_k,Retain,,0.88
+NaiveRAG,4,w/o prior,embedding_temperature,Repair,2,0.76
+NaiveRAG,4,w/o prior,Database_type,Repair,5,0.96
+NaiveRAG,4,w/o prior,chat_temperature,Repair,3,0.9
+NaiveRAG,5,MVP,embedding_top_k,Repair,2,0.84
+NaiveRAG,5,MVP,embedding_repeat_penalty,Repair,2,0.87
+NaiveRAG,5,MVP,embedding_num_ctx,Repair,4,0.91
+NaiveRAG,5,MVP,embedding_temperature,Repair,2,0.85
+NaiveRAG,5,MVP,Database_type,Repair,5,0.97
+NaiveRAG,5,MVP,CHUNK_SIZE,Repair,4,0.95
+NaiveRAG,5,MVP,CHUNK_OVERLAP,Repair,4,0.92
+NaiveRAG,5,MVP,chat_temperature,Repair,3,0.92
+NaiveRAG,5,MVP,chat_repeat_penalty,Repair,3,0.91
+NaiveRAG,5,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,5,MVP,chat_top_k,Repair,3,0.92
+NaiveRAG,5,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,5,w/o prior,embedding_repeat_penalty,Repair,2,0.91
+NaiveRAG,5,w/o prior,embedding_num_ctx,Retain,,0.9
+NaiveRAG,5,w/o prior,embedding_top_k,Repair,2,0.83
+NaiveRAG,5,w/o prior,CHUNK_SIZE,Repair,4,0.95
+NaiveRAG,5,w/o prior,RETRIEVER_K,Repair,4,0.95
+NaiveRAG,5,w/o prior,chat_num_ctx,Repair,4,0.93
+NaiveRAG,5,w/o prior,CHUNK_OVERLAP,Repair,4,0.92
+NaiveRAG,5,w/o prior,chat_repeat_penalty,Repair,3,0.87
+NaiveRAG,5,w/o prior,chat_top_k,Repair,3,0.85
+NaiveRAG,5,w/o prior,embedding_temperature,Retain,,0.82
+NaiveRAG,5,w/o prior,Database_type,Repair,5,0.97
+NaiveRAG,5,w/o prior,chat_temperature,Repair,3,0.9
+NaiveRAG,6,MVP,embedding_top_k,Repair,2,0.85
+NaiveRAG,6,MVP,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,6,MVP,embedding_num_ctx,Repair,4,0.92
+NaiveRAG,6,MVP,embedding_temperature,Repair,2,0.86
+NaiveRAG,6,MVP,Database_type,Repair,5,0.97
+NaiveRAG,6,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,6,MVP,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,6,MVP,chat_temperature,Repair,3,0.91
+NaiveRAG,6,MVP,chat_repeat_penalty,Repair,3,0.9
+NaiveRAG,6,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,6,MVP,chat_top_k,Repair,3,0.92
+NaiveRAG,6,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,6,w/o prior,chat_num_ctx,Retain,,0.94
+NaiveRAG,6,w/o prior,embedding_temperature,Repair,2,0.82
+NaiveRAG,6,w/o prior,CHUNK_OVERLAP,Repair,4,0.93
+NaiveRAG,6,w/o prior,embedding_num_ctx,Repair,4,0.89
+NaiveRAG,6,w/o prior,Database_type,Repair,5,0.96
+NaiveRAG,6,w/o prior,embedding_top_k,Repair,2,0.79
+NaiveRAG,6,w/o prior,embedding_repeat_penalty,Repair,2,0.83
+NaiveRAG,6,w/o prior,RETRIEVER_K,Repair,4,0.96
+NaiveRAG,6,w/o prior,chat_repeat_penalty,Repair,3,0.9
+NaiveRAG,6,w/o prior,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,6,w/o prior,chat_temperature,Repair,3,0.91
+NaiveRAG,6,w/o prior,chat_top_k,Repair,3,0.88
+NaiveRAG,7,MVP,embedding_top_k,Repair,2,0.82
+NaiveRAG,7,MVP,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,7,MVP,embedding_num_ctx,Repair,4,0.92
+NaiveRAG,7,MVP,embedding_temperature,Repair,2,0.88
+NaiveRAG,7,MVP,Database_type,Repair,5,0.97
+NaiveRAG,7,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,7,MVP,CHUNK_OVERLAP,Repair,4,0.93
+NaiveRAG,7,MVP,chat_temperature,Repair,3,0.92
+NaiveRAG,7,MVP,chat_repeat_penalty,Repair,3,0.91
+NaiveRAG,7,MVP,chat_num_ctx,Repair,4,0.96
+NaiveRAG,7,MVP,chat_top_k,Repair,3,0.92
+NaiveRAG,7,MVP,RETRIEVER_K,Repair,4,0.98
+NaiveRAG,7,w/o prior,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,7,w/o prior,Database_type,Repair,5,0.97
+NaiveRAG,7,w/o prior,embedding_temperature,Repair,2,0.85
+NaiveRAG,7,w/o prior,embedding_top_k,Repair,2,0.79
+NaiveRAG,7,w/o prior,chat_top_k,Repair,3,0.93
+NaiveRAG,7,w/o prior,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,7,w/o prior,chat_repeat_penalty,Repair,3,0.93
+NaiveRAG,7,w/o prior,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,7,w/o prior,chat_temperature,Repair,3,0.91
+NaiveRAG,7,w/o prior,embedding_num_ctx,Repair,4,0.92
+NaiveRAG,7,w/o prior,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,7,w/o prior,chat_num_ctx,Repair,4,0.96
+NaiveRAG,8,MVP,embedding_top_k,Repair,2,0.84
+NaiveRAG,8,MVP,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,8,MVP,embedding_num_ctx,Repair,4,0.91
+NaiveRAG,8,MVP,embedding_temperature,Repair,2,0.87
+NaiveRAG,8,MVP,Database_type,Repair,5,0.97
+NaiveRAG,8,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,8,MVP,CHUNK_OVERLAP,Repair,3,0.92
+NaiveRAG,8,MVP,chat_temperature,Repair,3,0.9
+NaiveRAG,8,MVP,chat_repeat_penalty,Repair,3,0.9
+NaiveRAG,8,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,8,MVP,chat_top_k,Repair,3,0.9
+NaiveRAG,8,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,8,w/o prior,embedding_top_k,Repair,2,0.82
+NaiveRAG,8,w/o prior,RETRIEVER_K,Retain,,0.95
+NaiveRAG,8,w/o prior,embedding_repeat_penalty,Repair,2,0.88
+NaiveRAG,8,w/o prior,embedding_temperature,Repair,2,0.85
+NaiveRAG,8,w/o prior,chat_repeat_penalty,Repair,3,0.92
+NaiveRAG,8,w/o prior,embedding_num_ctx,Repair,4,0.93
+NaiveRAG,8,w/o prior,chat_temperature,Repair,3,0.9
+NaiveRAG,8,w/o prior,Database_type,Repair,5,0.97
+NaiveRAG,8,w/o prior,chat_num_ctx,Repair,4,0.95
+NaiveRAG,8,w/o prior,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,8,w/o prior,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,8,w/o prior,chat_top_k,Repair,3,0.91
+NaiveRAG,9,MVP,embedding_top_k,Repair,2,0.84
+NaiveRAG,9,MVP,embedding_repeat_penalty,Repair,2,0.9
+NaiveRAG,9,MVP,embedding_num_ctx,Repair,4,0.92
+NaiveRAG,9,MVP,embedding_temperature,Repair,2,0.89
+NaiveRAG,9,MVP,Database_type,Repair,5,0.97
+NaiveRAG,9,MVP,CHUNK_SIZE,Repair,4,0.96
+NaiveRAG,9,MVP,CHUNK_OVERLAP,Repair,4,0.94
+NaiveRAG,9,MVP,chat_temperature,Repair,3,0.91
+NaiveRAG,9,MVP,chat_repeat_penalty,Repair,3,0.93
+NaiveRAG,9,MVP,chat_num_ctx,Repair,4,0.95
+NaiveRAG,9,MVP,chat_top_k,Repair,3,0.91
+NaiveRAG,9,MVP,RETRIEVER_K,Repair,4,0.97
+NaiveRAG,9,w/o prior,embedding_temperature,Repair,2,0.84
+NaiveRAG,9,w/o prior,CHUNK_SIZE,Retain,,0.95
+NaiveRAG,9,w/o prior,chat_top_k,Repair,3,0.94
+NaiveRAG,9,w/o prior,embedding_num_ctx,Repair,4,0.91
+NaiveRAG,9,w/o prior,CHUNK_OVERLAP,Repair,4,0.93
+NaiveRAG,9,w/o prior,RETRIEVER_K,Repair,4,0.96
+NaiveRAG,9,w/o prior,chat_temperature,Repair,3,0.91
+NaiveRAG,9,w/o prior,embedding_top_k,Repair,2,0.77
+NaiveRAG,9,w/o prior,Database_type,Repair,5,0.97
+NaiveRAG,9,w/o prior,chat_num_ctx,Repair,4,0.94
+NaiveRAG,9,w/o prior,chat_repeat_penalty,Retain,,0.93
+NaiveRAG,9,w/o prior,embedding_repeat_penalty,Retain,,0.82
+LightRAG,0,MVP,llm_model_max_async,Retain,,0.96
+LightRAG,0,MVP,embedding_func_max_async,Retain,,0.94
+LightRAG,0,MVP,llm_model_name,Retain,,0.96
+LightRAG,0,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.92
+LightRAG,0,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.95
+LightRAG,0,MVP,llm_model_kwargs.option.top_k,Repair,2,0.91
+LightRAG,0,MVP,llm_model_kwargs.option.top_p,Repair,2,0.93
+LightRAG,0,MVP,llm_model_kwargs.option.temperature,Repair,3,0.9
+LightRAG,0,MVP,summary_to_max_tokens,Repair,3,0.87
+LightRAG,0,MVP,chunk_overlap_token_size,Repair,4,0.9
+LightRAG,0,MVP,force_llm_summary_on_merge,Repair,3,0.96
+LightRAG,0,MVP,chunk_token_size,Repair,4,0.95
+LightRAG,0,MVP,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,0,MVP,llm_model_max_token_size,Repair,4,0.91
+LightRAG,0,MVP,max_parallel_insert,Repair,4,0.96
+LightRAG,0,MVP,embedding_batch_num,Repair,4,0.95
+LightRAG,0,MVP,cosine_threshold,Repair,4,0.96
+LightRAG,0,MVP,mode,Repair,5,0.98
+LightRAG,0,MVP,max_token_for_text_unit,Repair,4,0.94
+LightRAG,0,MVP,max_token_for_global_context,Repair,3,0.94
+LightRAG,0,MVP,max_token_for_local_context,Repair,3,0.94
+LightRAG,0,MVP,response_type,Repair,1,0.98
+LightRAG,0,MVP,top_k,Repair,4,0.98
+LightRAG,0,w/o prior,embedding_func_max_async,Retain,,0.95
+LightRAG,0,w/o prior,llm_model_max_async,Retain,,0.96
+LightRAG,0,w/o prior,llm_model_kwargs.option.repeat_penalty,Repair,2,0.9
+LightRAG,0,w/o prior,llm_model_kwargs.option.top_p,Repair,3,0.94
+LightRAG,0,w/o prior,summary_to_max_tokens,Repair,3,0.87
+LightRAG,0,w/o prior,llm_model_max_token_size,Repair,4,0.93
+LightRAG,0,w/o prior,chunk_overlap_token_size,Repair,4,0.89
+LightRAG,0,w/o prior,chunk_token_size,Repair,4,0.94
+LightRAG,0,w/o prior,embedding_batch_num,Retain,,0.94
+LightRAG,0,w/o prior,llm_model_kwargs.option.top_k,Repair,3,0.9
+LightRAG,0,w/o prior,max_token_for_local_context,Repair,3,0.94
+LightRAG,0,w/o prior,cosine_threshold,Repair,4,0.95
+LightRAG,0,w/o prior,llm_model_name,Repair,5,0.96
+LightRAG,0,w/o prior,force_llm_summary_on_merge,Repair,3,0.94
+LightRAG,0,w/o prior,max_token_for_global_context,Repair,3,0.95
+LightRAG,0,w/o prior,llm_model_kwargs.option.temperature,Repair,3,0.92
+LightRAG,0,w/o prior,llm_model_kwargs.option.num_ctx,Repair,4,0.94
+LightRAG,0,w/o prior,top_k,Repair,4,0.96
+LightRAG,0,w/o prior,entity_extract_max_gleaning,Repair,3,0.93
+LightRAG,0,w/o prior,max_parallel_insert,Repair,4,0.95
+LightRAG,0,w/o prior,response_type,Repair,1,0.97
+LightRAG,0,w/o prior,max_token_for_text_unit,Repair,4,0.95
+LightRAG,0,w/o prior,mode,Repair,5,0.98
+LightRAG,1,MVP,llm_model_max_async,Retain,,0.96
+LightRAG,1,MVP,embedding_func_max_async,Retain,,0.95
+LightRAG,1,MVP,llm_model_name,Retain,,0.96
+LightRAG,1,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.92
+LightRAG,1,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.94
+LightRAG,1,MVP,llm_model_kwargs.option.top_k,Repair,2,0.9
+LightRAG,1,MVP,llm_model_kwargs.option.top_p,Repair,2,0.93
+LightRAG,1,MVP,llm_model_kwargs.option.temperature,Repair,3,0.91
+LightRAG,1,MVP,summary_to_max_tokens,Repair,3,0.86
+LightRAG,1,MVP,chunk_overlap_token_size,Repair,3,0.9
+LightRAG,1,MVP,force_llm_summary_on_merge,Repair,3,0.96
+LightRAG,1,MVP,chunk_token_size,Repair,4,0.95
+LightRAG,1,MVP,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,1,MVP,llm_model_max_token_size,Repair,4,0.89
+LightRAG,1,MVP,max_parallel_insert,Repair,4,0.96
+LightRAG,1,MVP,embedding_batch_num,Repair,4,0.95
+LightRAG,1,MVP,cosine_threshold,Repair,4,0.96
+LightRAG,1,MVP,mode,Repair,5,0.97
+LightRAG,1,MVP,max_token_for_text_unit,Repair,4,0.95
+LightRAG,1,MVP,max_token_for_global_context,Repair,3,0.94
+LightRAG,1,MVP,max_token_for_local_context,Repair,3,0.94
+LightRAG,1,MVP,response_type,Repair,1,0.98
+LightRAG,1,MVP,top_k,Repair,4,0.97
+LightRAG,1,w/o prior,llm_model_max_async,Retain,,0.96
+LightRAG,1,w/o prior,entity_extract_max_gleaning,Repair,3,0.95
+LightRAG,1,w/o prior,force_llm_summary_on_merge,Repair,3,0.96
+LightRAG,1,w/o prior,embedding_batch_num,Repair,4,0.94
+LightRAG,1,w/o prior,top_k,Retain,,0.95
+LightRAG,1,w/o prior,summary_to_max_tokens,Repair,3,0.84
+LightRAG,1,w/o prior,max_token_for_text_unit,Repair,4,0.94
+LightRAG,1,w/o prior,max_token_for_global_context,Repair,3,0.95
+LightRAG,1,w/o prior,response_type,Repair,1,0.98
+LightRAG,1,w/o prior,embedding_func_max_async,Repair,4,0.96
+LightRAG,1,w/o prior,max_token_for_local_context,Repair,3,0.94
+LightRAG,1,w/o prior,llm_model_kwargs.option.num_ctx,Repair,4,0.91
+LightRAG,1,w/o prior,llm_model_kwargs.option.top_p,Repair,2,0.92
+LightRAG,1,w/o prior,llm_model_max_token_size,Repair,4,0.88
+LightRAG,1,w/o prior,llm_model_name,Repair,5,0.97
+LightRAG,1,w/o prior,max_parallel_insert,Repair,4,0.95
+LightRAG,1,w/o prior,llm_model_kwargs.option.repeat_penalty,Retain,,0.86
+LightRAG,1,w/o prior,llm_model_kwargs.option.temperature,Retain,,0.91
+LightRAG,1,w/o prior,llm_model_kwargs.option.top_k,Retain,,0.87
+LightRAG,1,w/o prior,chunk_overlap_token_size,Repair,3,0.9
+LightRAG,1,w/o prior,chunk_token_size,Repair,4,0.96
+LightRAG,1,w/o prior,mode,Repair,5,0.98
+LightRAG,1,w/o prior,cosine_threshold,Repair,4,0.96
+LightRAG,2,MVP,llm_model_max_async,Retain,,0.95
+LightRAG,2,MVP,embedding_func_max_async,Retain,,0.94
+LightRAG,2,MVP,llm_model_name,Retain,,0.96
+LightRAG,2,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.92
+LightRAG,2,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.93
+LightRAG,2,MVP,llm_model_kwargs.option.top_k,Repair,2,0.9
+LightRAG,2,MVP,llm_model_kwargs.option.top_p,Repair,2,0.94
+LightRAG,2,MVP,llm_model_kwargs.option.temperature,Repair,2,0.92
+LightRAG,2,MVP,summary_to_max_tokens,Repair,3,0.86
+LightRAG,2,MVP,chunk_overlap_token_size,Repair,4,0.9
+LightRAG,2,MVP,force_llm_summary_on_merge,Repair,3,0.96
+LightRAG,2,MVP,chunk_token_size,Repair,4,0.95
+LightRAG,2,MVP,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,2,MVP,llm_model_max_token_size,Repair,4,0.9
+LightRAG,2,MVP,max_parallel_insert,Repair,4,0.95
+LightRAG,2,MVP,embedding_batch_num,Repair,4,0.95
+LightRAG,2,MVP,cosine_threshold,Repair,4,0.96
+LightRAG,2,MVP,mode,Repair,5,0.97
+LightRAG,2,MVP,max_token_for_text_unit,Repair,4,0.95
+LightRAG,2,MVP,max_token_for_global_context,Repair,3,0.94
+LightRAG,2,MVP,max_token_for_local_context,Repair,3,0.94
+LightRAG,2,MVP,response_type,Retain,,0.97
+LightRAG,2,MVP,top_k,Repair,4,0.97
+LightRAG,2,w/o prior,max_token_for_text_unit,Repair,4,0.94
+LightRAG,2,w/o prior,max_parallel_insert,Repair,4,0.91
+LightRAG,2,w/o prior,top_k,Repair,4,0.95
+LightRAG,2,w/o prior,response_type,Repair,1,0.98
+LightRAG,2,w/o prior,max_token_for_global_context,Repair,3,0.94
+LightRAG,2,w/o prior,llm_model_kwargs.option.repeat_penalty,Repair,2,0.89
+LightRAG,2,w/o prior,embedding_batch_num,Repair,4,0.94
+LightRAG,2,w/o prior,chunk_overlap_token_size,Repair,3,0.9
+LightRAG,2,w/o prior,embedding_func_max_async,Repair,4,0.94
+LightRAG,2,w/o prior,llm_model_name,Repair,5,0.97
+LightRAG,2,w/o prior,llm_model_kwargs.option.temperature,Retain,,0.88
+LightRAG,2,w/o prior,llm_model_max_async,Repair,4,0.96
+LightRAG,2,w/o prior,max_token_for_local_context,Repair,3,0.95
+LightRAG,2,w/o prior,llm_model_kwargs.option.top_k,Retain,,0.86
+LightRAG,2,w/o prior,force_llm_summary_on_merge,Retain,,0.94
+LightRAG,2,w/o prior,cosine_threshold,Repair,4,0.97
+LightRAG,2,w/o prior,entity_extract_max_gleaning,Retain,,0.93
+LightRAG,2,w/o prior,llm_model_kwargs.option.num_ctx,Repair,4,0.94
+LightRAG,2,w/o prior,llm_model_kwargs.option.top_p,Retain,,0.87
+LightRAG,2,w/o prior,summary_to_max_tokens,Retain,,0.88
+LightRAG,2,w/o prior,chunk_token_size,Repair,4,0.96
+LightRAG,2,w/o prior,llm_model_max_token_size,Repair,4,0.9
+LightRAG,2,w/o prior,mode,Repair,5,0.98
+LightRAG,3,MVP,llm_model_max_async,Retain,,0.95
+LightRAG,3,MVP,embedding_func_max_async,Retain,,0.94
+LightRAG,3,MVP,llm_model_name,Retain,,0.95
+LightRAG,3,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.9
+LightRAG,3,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.91
+LightRAG,3,MVP,llm_model_kwargs.option.top_k,Repair,2,0.9
+LightRAG,3,MVP,llm_model_kwargs.option.top_p,Repair,2,0.93
+LightRAG,3,MVP,llm_model_kwargs.option.temperature,Repair,3,0.9
+LightRAG,3,MVP,summary_to_max_tokens,Repair,3,0.85
+LightRAG,3,MVP,chunk_overlap_token_size,Repair,4,0.88
+LightRAG,3,MVP,force_llm_summary_on_merge,Repair,3,0.94
+LightRAG,3,MVP,chunk_token_size,Repair,4,0.94
+LightRAG,3,MVP,entity_extract_max_gleaning,Repair,3,0.92
+LightRAG,3,MVP,llm_model_max_token_size,Repair,4,0.88
+LightRAG,3,MVP,max_parallel_insert,Repair,4,0.93
+LightRAG,3,MVP,embedding_batch_num,Repair,4,0.94
+LightRAG,3,MVP,cosine_threshold,Repair,4,0.95
+LightRAG,3,MVP,mode,Repair,5,0.96
+LightRAG,3,MVP,max_token_for_text_unit,Repair,4,0.93
+LightRAG,3,MVP,max_token_for_global_context,Repair,3,0.92
+LightRAG,3,MVP,max_token_for_local_context,Repair,3,0.92
+LightRAG,3,MVP,response_type,Repair,1,0.97
+LightRAG,3,MVP,top_k,Repair,4,0.96
+LightRAG,3,w/o prior,llm_model_max_async,Retain,,0.95
+LightRAG,3,w/o prior,max_parallel_insert,Repair,4,0.92
+LightRAG,3,w/o prior,cosine_threshold,Retain,,0.94
+LightRAG,3,w/o prior,chunk_token_size,Retain,,0.9
+LightRAG,3,w/o prior,max_token_for_text_unit,Repair,3,0.91
+LightRAG,3,w/o prior,mode,Repair,5,0.97
+LightRAG,3,w/o prior,llm_model_name,Repair,5,0.94
+LightRAG,3,w/o prior,top_k,Repair,4,0.94
+LightRAG,3,w/o prior,summary_to_max_tokens,Repair,3,0.81
+LightRAG,3,w/o prior,entity_extract_max_gleaning,Retain,,0.91
+LightRAG,3,w/o prior,llm_model_kwargs.option.top_k,Repair,3,0.8
+LightRAG,3,w/o prior,llm_model_kwargs.option.top_p,Repair,3,0.88
+LightRAG,3,w/o prior,max_token_for_local_context,Repair,3,0.94
+LightRAG,3,w/o prior,llm_model_kwargs.option.repeat_penalty,Repair,2,0.84
+LightRAG,3,w/o prior,embedding_batch_num,Repair,4,0.95
+LightRAG,3,w/o prior,embedding_func_max_async,Repair,4,0.95
+LightRAG,3,w/o prior,llm_model_kwargs.option.num_ctx,Repair,4,0.92
+LightRAG,3,w/o prior,chunk_overlap_token_size,Repair,3,0.85
+LightRAG,3,w/o prior,llm_model_kwargs.option.temperature,Repair,3,0.9
+LightRAG,3,w/o prior,response_type,Repair,1,0.97
+LightRAG,3,w/o prior,llm_model_max_token_size,Repair,4,0.87
+LightRAG,3,w/o prior,max_token_for_global_context,Repair,3,0.95
+LightRAG,3,w/o prior,force_llm_summary_on_merge,Repair,3,0.94
+LightRAG,4,MVP,llm_model_max_async,Retain,,0.95
+LightRAG,4,MVP,embedding_func_max_async,Retain,,0.94
+LightRAG,4,MVP,llm_model_name,Retain,,0.96
+LightRAG,4,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.91
+LightRAG,4,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.93
+LightRAG,4,MVP,llm_model_kwargs.option.top_k,Repair,2,0.9
+LightRAG,4,MVP,llm_model_kwargs.option.top_p,Repair,2,0.93
+LightRAG,4,MVP,llm_model_kwargs.option.temperature,Repair,3,0.9
+LightRAG,4,MVP,summary_to_max_tokens,Repair,3,0.86
+LightRAG,4,MVP,chunk_overlap_token_size,Repair,3,0.88
+LightRAG,4,MVP,force_llm_summary_on_merge,Repair,3,0.95
+LightRAG,4,MVP,chunk_token_size,Repair,4,0.94
+LightRAG,4,MVP,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,4,MVP,llm_model_max_token_size,Repair,4,0.9
+LightRAG,4,MVP,max_parallel_insert,Repair,4,0.94
+LightRAG,4,MVP,embedding_batch_num,Repair,4,0.94
+LightRAG,4,MVP,cosine_threshold,Repair,4,0.96
+LightRAG,4,MVP,mode,Repair,5,0.97
+LightRAG,4,MVP,max_token_for_text_unit,Repair,4,0.94
+LightRAG,4,MVP,max_token_for_global_context,Repair,3,0.94
+LightRAG,4,MVP,max_token_for_local_context,Repair,3,0.94
+LightRAG,4,MVP,response_type,Retain,,0.97
+LightRAG,4,MVP,top_k,Repair,4,0.97
+LightRAG,4,w/o prior,force_llm_summary_on_merge,Repair,3,0.95
+LightRAG,4,w/o prior,embedding_func_max_async,Retain,,0.94
+LightRAG,4,w/o prior,llm_model_kwargs.option.num_ctx,Retain,,0.91
+LightRAG,4,w/o prior,llm_model_max_async,Retain,,0.95
+LightRAG,4,w/o prior,llm_model_kwargs.option.repeat_penalty,Repair,2,0.9
+LightRAG,4,w/o prior,cosine_threshold,Retain,,0.94
+LightRAG,4,w/o prior,llm_model_kwargs.option.temperature,Repair,3,0.9
+LightRAG,4,w/o prior,chunk_token_size,Repair,4,0.92
+LightRAG,4,w/o prior,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,4,w/o prior,max_parallel_insert,Repair,4,0.93
+LightRAG,4,w/o prior,chunk_overlap_token_size,Retain,,0.86
+LightRAG,4,w/o prior,summary_to_max_tokens,Repair,3,0.85
+LightRAG,4,w/o prior,top_k,Repair,4,0.95
+LightRAG,4,w/o prior,mode,Repair,5,0.96
+LightRAG,4,w/o prior,response_type,Repair,1,0.97
+LightRAG,4,w/o prior,max_token_for_global_context,Repair,3,0.94
+LightRAG,4,w/o prior,embedding_batch_num,Repair,4,0.95
+LightRAG,4,w/o prior,llm_model_name,Repair,5,0.96
+LightRAG,4,w/o prior,max_token_for_text_unit,Repair,4,0.94
+LightRAG,4,w/o prior,llm_model_max_token_size,Repair,4,0.91
+LightRAG,4,w/o prior,max_token_for_local_context,Repair,3,0.95
+LightRAG,4,w/o prior,llm_model_kwargs.option.top_k,Repair,3,0.86
+LightRAG,4,w/o prior,llm_model_kwargs.option.top_p,Repair,3,0.9
+LightRAG,5,MVP,llm_model_max_async,Retain,,0.95
+LightRAG,5,MVP,embedding_func_max_async,Retain,,0.94
+LightRAG,5,MVP,llm_model_name,Retain,,0.95
+LightRAG,5,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.91
+LightRAG,5,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.92
+LightRAG,5,MVP,llm_model_kwargs.option.top_k,Repair,3,0.9
+LightRAG,5,MVP,llm_model_kwargs.option.top_p,Repair,3,0.93
+LightRAG,5,MVP,llm_model_kwargs.option.temperature,Repair,3,0.91
+LightRAG,5,MVP,summary_to_max_tokens,Repair,3,0.86
+LightRAG,5,MVP,chunk_overlap_token_size,Repair,4,0.88
+LightRAG,5,MVP,force_llm_summary_on_merge,Repair,3,0.94
+LightRAG,5,MVP,chunk_token_size,Repair,4,0.95
+LightRAG,5,MVP,entity_extract_max_gleaning,Repair,3,0.92
+LightRAG,5,MVP,llm_model_max_token_size,Repair,4,0.89
+LightRAG,5,MVP,max_parallel_insert,Repair,4,0.94
+LightRAG,5,MVP,embedding_batch_num,Repair,4,0.94
+LightRAG,5,MVP,cosine_threshold,Repair,4,0.95
+LightRAG,5,MVP,mode,Repair,5,0.97
+LightRAG,5,MVP,max_token_for_text_unit,Repair,4,0.94
+LightRAG,5,MVP,max_token_for_global_context,Repair,3,0.93
+LightRAG,5,MVP,max_token_for_local_context,Repair,3,0.93
+LightRAG,5,MVP,response_type,Repair,1,0.97
+LightRAG,5,MVP,top_k,Repair,4,0.97
+LightRAG,5,w/o prior,force_llm_summary_on_merge,Repair,3,0.96
+LightRAG,5,w/o prior,embedding_func_max_async,Retain,,0.95
+LightRAG,5,w/o prior,llm_model_kwargs.option.num_ctx,Retain,,0.91
+LightRAG,5,w/o prior,llm_model_max_async,Retain,,0.96
+LightRAG,5,w/o prior,llm_model_kwargs.option.repeat_penalty,Repair,2,0.92
+LightRAG,5,w/o prior,cosine_threshold,Retain,,0.95
+LightRAG,5,w/o prior,llm_model_kwargs.option.temperature,Repair,3,0.9
+LightRAG,5,w/o prior,chunk_token_size,Repair,4,0.94
+LightRAG,5,w/o prior,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,5,w/o prior,max_parallel_insert,Repair,4,0.95
+LightRAG,5,w/o prior,chunk_overlap_token_size,Retain,,0.87
+LightRAG,5,w/o prior,summary_to_max_tokens,Retain,,0.84
+LightRAG,5,w/o prior,top_k,Repair,4,0.96
+LightRAG,5,w/o prior,mode,Repair,5,0.97
+LightRAG,5,w/o prior,response_type,Repair,1,0.98
+LightRAG,5,w/o prior,max_token_for_global_context,Repair,3,0.96
+LightRAG,5,w/o prior,embedding_batch_num,Repair,4,0.96
+LightRAG,5,w/o prior,llm_model_name,Repair,5,0.97
+LightRAG,5,w/o prior,max_token_for_text_unit,Repair,4,0.94
+LightRAG,5,w/o prior,llm_model_max_token_size,Repair,4,0.91
+LightRAG,5,w/o prior,max_token_for_local_context,Repair,3,0.96
+LightRAG,5,w/o prior,llm_model_kwargs.option.top_k,Repair,2,0.88
+LightRAG,5,w/o prior,llm_model_kwargs.option.top_p,Repair,2,0.92
+LightRAG,6,MVP,llm_model_max_async,Retain,,0.95
+LightRAG,6,MVP,embedding_func_max_async,Retain,,0.94
+LightRAG,6,MVP,llm_model_name,Retain,,0.95
+LightRAG,6,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.92
+LightRAG,6,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.91
+LightRAG,6,MVP,llm_model_kwargs.option.top_k,Repair,2,0.88
+LightRAG,6,MVP,llm_model_kwargs.option.top_p,Repair,2,0.93
+LightRAG,6,MVP,llm_model_kwargs.option.temperature,Repair,3,0.91
+LightRAG,6,MVP,summary_to_max_tokens,Repair,3,0.85
+LightRAG,6,MVP,chunk_overlap_token_size,Repair,4,0.88
+LightRAG,6,MVP,force_llm_summary_on_merge,Repair,3,0.95
+LightRAG,6,MVP,chunk_token_size,Repair,4,0.94
+LightRAG,6,MVP,entity_extract_max_gleaning,Repair,3,0.93
+LightRAG,6,MVP,llm_model_max_token_size,Repair,4,0.9
+LightRAG,6,MVP,max_parallel_insert,Repair,4,0.95
+LightRAG,6,MVP,embedding_batch_num,Repair,4,0.95
+LightRAG,6,MVP,cosine_threshold,Repair,4,0.95
+LightRAG,6,MVP,mode,Repair,5,0.97
+LightRAG,6,MVP,max_token_for_text_unit,Repair,4,0.94
+LightRAG,6,MVP,max_token_for_global_context,Repair,3,0.94
+LightRAG,6,MVP,max_token_for_local_context,Repair,3,0.94
+LightRAG,6,MVP,response_type,Repair,1,0.97
+LightRAG,6,MVP,top_k,Repair,4,0.97
+LightRAG,6,w/o prior,max_token_for_text_unit,Repair,4,0.95
+LightRAG,6,w/o prior,max_parallel_insert,Repair,4,0.94
+LightRAG,6,w/o prior,top_k,Retain,,0.94
+LightRAG,6,w/o prior,response_type,Repair,1,0.98
+LightRAG,6,w/o prior,max_token_for_global_context,Repair,3,0.95
+LightRAG,6,w/o prior,llm_model_kwargs.option.repeat_penalty,Repair,2,0.91
+LightRAG,6,w/o prior,embedding_batch_num,Retain,,0.93
+LightRAG,6,w/o prior,chunk_overlap_token_size,Repair,3,0.88
+LightRAG,6,w/o prior,embedding_func_max_async,Repair,4,0.94
+LightRAG,6,w/o prior,llm_model_name,Repair,5,0.97
+LightRAG,6,w/o prior,llm_model_kwargs.option.temperature,Retain,,0.88
+LightRAG,6,w/o prior,llm_model_max_async,Repair,5,0.96
+LightRAG,6,w/o prior,max_token_for_local_context,Repair,3,0.96
+LightRAG,6,w/o prior,llm_model_kwargs.option.top_k,Retain,,0.85
+LightRAG,6,w/o prior,force_llm_summary_on_merge,Retain,,0.93
+LightRAG,6,w/o prior,cosine_threshold,Repair,4,0.96
+LightRAG,6,w/o prior,entity_extract_max_gleaning,Retain,,0.94
+LightRAG,6,w/o prior,llm_model_kwargs.option.num_ctx,Repair,4,0.94
+LightRAG,6,w/o prior,llm_model_kwargs.option.top_p,Retain,,0.87
+LightRAG,6,w/o prior,summary_to_max_tokens,Retain,,0.85
+LightRAG,6,w/o prior,chunk_token_size,Repair,4,0.95
+LightRAG,6,w/o prior,llm_model_max_token_size,Repair,4,0.88
+LightRAG,6,w/o prior,mode,Repair,5,0.98
+LightRAG,7,MVP,llm_model_max_async,Retain,,0.96
+LightRAG,7,MVP,embedding_func_max_async,Retain,,0.95
+LightRAG,7,MVP,llm_model_name,Retain,,0.96
+LightRAG,7,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.93
+LightRAG,7,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.93
+LightRAG,7,MVP,llm_model_kwargs.option.top_k,Repair,2,0.91
+LightRAG,7,MVP,llm_model_kwargs.option.top_p,Repair,2,0.94
+LightRAG,7,MVP,llm_model_kwargs.option.temperature,Repair,3,0.92
+LightRAG,7,MVP,summary_to_max_tokens,Repair,3,0.86
+LightRAG,7,MVP,chunk_overlap_token_size,Repair,4,0.9
+LightRAG,7,MVP,force_llm_summary_on_merge,Repair,3,0.95
+LightRAG,7,MVP,chunk_token_size,Repair,4,0.95
+LightRAG,7,MVP,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,7,MVP,llm_model_max_token_size,Repair,4,0.91
+LightRAG,7,MVP,max_parallel_insert,Repair,4,0.96
+LightRAG,7,MVP,embedding_batch_num,Repair,4,0.95
+LightRAG,7,MVP,cosine_threshold,Repair,4,0.96
+LightRAG,7,MVP,mode,Repair,5,0.97
+LightRAG,7,MVP,max_token_for_text_unit,Repair,4,0.94
+LightRAG,7,MVP,max_token_for_global_context,Repair,3,0.94
+LightRAG,7,MVP,max_token_for_local_context,Repair,3,0.94
+LightRAG,7,MVP,response_type,Repair,1,0.97
+LightRAG,7,MVP,top_k,Repair,4,0.97
+LightRAG,7,w/o prior,force_llm_summary_on_merge,Repair,3,0.96
+LightRAG,7,w/o prior,max_token_for_text_unit,Repair,4,0.94
+LightRAG,7,w/o prior,llm_model_name,Retain,,0.96
+LightRAG,7,w/o prior,embedding_batch_num,Repair,3,0.95
+LightRAG,7,w/o prior,cosine_threshold,Retain,,0.96
+LightRAG,7,w/o prior,llm_model_kwargs.option.num_ctx,Retain,,0.93
+LightRAG,7,w/o prior,llm_model_kwargs.option.temperature,Repair,3,0.92
+LightRAG,7,w/o prior,response_type,Repair,1,0.98
+LightRAG,7,w/o prior,llm_model_kwargs.option.top_p,Repair,3,0.93
+LightRAG,7,w/o prior,llm_model_max_async,Repair,4,0.97
+LightRAG,7,w/o prior,llm_model_kwargs.option.repeat_penalty,Repair,2,0.87
+LightRAG,7,w/o prior,llm_model_kwargs.option.top_k,Repair,3,0.91
+LightRAG,7,w/o prior,max_token_for_global_context,Repair,3,0.95
+LightRAG,7,w/o prior,mode,Repair,5,0.98
+LightRAG,7,w/o prior,chunk_token_size,Repair,4,0.95
+LightRAG,7,w/o prior,max_token_for_local_context,Repair,3,0.96
+LightRAG,7,w/o prior,summary_to_max_tokens,Repair,3,0.87
+LightRAG,7,w/o prior,entity_extract_max_gleaning,Repair,3,0.95
+LightRAG,7,w/o prior,llm_model_max_token_size,Repair,4,0.91
+LightRAG,7,w/o prior,embedding_func_max_async,Repair,4,0.97
+LightRAG,7,w/o prior,chunk_overlap_token_size,Repair,3,0.92
+LightRAG,7,w/o prior,top_k,Repair,4,0.98
+LightRAG,7,w/o prior,max_parallel_insert,Repair,4,0.96
+LightRAG,8,MVP,llm_model_max_async,Retain,,0.95
+LightRAG,8,MVP,embedding_func_max_async,Retain,,0.94
+LightRAG,8,MVP,llm_model_name,Retain,,0.95
+LightRAG,8,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.9
+LightRAG,8,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.93
+LightRAG,8,MVP,llm_model_kwargs.option.top_k,Repair,2,0.9
+LightRAG,8,MVP,llm_model_kwargs.option.top_p,Repair,2,0.93
+LightRAG,8,MVP,llm_model_kwargs.option.temperature,Repair,3,0.9
+LightRAG,8,MVP,summary_to_max_tokens,Repair,3,0.86
+LightRAG,8,MVP,chunk_overlap_token_size,Repair,3,0.88
+LightRAG,8,MVP,force_llm_summary_on_merge,Repair,3,0.95
+LightRAG,8,MVP,chunk_token_size,Repair,4,0.94
+LightRAG,8,MVP,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,8,MVP,llm_model_max_token_size,Repair,4,0.9
+LightRAG,8,MVP,max_parallel_insert,Repair,4,0.95
+LightRAG,8,MVP,embedding_batch_num,Repair,4,0.94
+LightRAG,8,MVP,cosine_threshold,Repair,4,0.95
+LightRAG,8,MVP,mode,Repair,5,0.96
+LightRAG,8,MVP,max_token_for_text_unit,Repair,4,0.93
+LightRAG,8,MVP,max_token_for_global_context,Repair,3,0.93
+LightRAG,8,MVP,max_token_for_local_context,Repair,3,0.93
+LightRAG,8,MVP,response_type,Repair,1,0.97
+LightRAG,8,MVP,top_k,Repair,4,0.96
+LightRAG,8,w/o prior,llm_model_max_async,Retain,,0.96
+LightRAG,8,w/o prior,entity_extract_max_gleaning,Repair,3,0.95
+LightRAG,8,w/o prior,force_llm_summary_on_merge,Repair,3,0.96
+LightRAG,8,w/o prior,embedding_batch_num,Retain,,0.94
+LightRAG,8,w/o prior,top_k,Retain,,0.95
+LightRAG,8,w/o prior,summary_to_max_tokens,Repair,3,0.85
+LightRAG,8,w/o prior,max_token_for_text_unit,Retain,,0.93
+LightRAG,8,w/o prior,max_token_for_global_context,Repair,3,0.94
+LightRAG,8,w/o prior,response_type,Repair,1,0.98
+LightRAG,8,w/o prior,embedding_func_max_async,Repair,4,0.96
+LightRAG,8,w/o prior,max_token_for_local_context,Repair,3,0.95
+LightRAG,8,w/o prior,llm_model_kwargs.option.num_ctx,Repair,4,0.93
+LightRAG,8,w/o prior,llm_model_kwargs.option.top_p,Repair,3,0.91
+LightRAG,8,w/o prior,llm_model_max_token_size,Repair,4,0.9
+LightRAG,8,w/o prior,llm_model_name,Repair,5,0.97
+LightRAG,8,w/o prior,max_parallel_insert,Repair,4,0.94
+LightRAG,8,w/o prior,llm_model_kwargs.option.repeat_penalty,Repair,2,0.86
+LightRAG,8,w/o prior,llm_model_kwargs.option.temperature,Repair,3,0.93
+LightRAG,8,w/o prior,llm_model_kwargs.option.top_k,Repair,3,0.89
+LightRAG,8,w/o prior,chunk_overlap_token_size,Repair,3,0.87
+LightRAG,8,w/o prior,chunk_token_size,Repair,4,0.94
+LightRAG,8,w/o prior,mode,Repair,5,0.98
+LightRAG,8,w/o prior,cosine_threshold,Repair,4,0.96
+LightRAG,9,MVP,llm_model_max_async,Retain,,0.96
+LightRAG,9,MVP,embedding_func_max_async,Retain,,0.95
+LightRAG,9,MVP,llm_model_name,Retain,,0.96
+LightRAG,9,MVP,llm_model_kwargs.option.num_ctx,Retain,,0.93
+LightRAG,9,MVP,llm_model_kwargs.option.repeat_penalty,Repair,2,0.94
+LightRAG,9,MVP,llm_model_kwargs.option.top_k,Repair,2,0.91
+LightRAG,9,MVP,llm_model_kwargs.option.top_p,Repair,2,0.95
+LightRAG,9,MVP,llm_model_kwargs.option.temperature,Repair,3,0.92
+LightRAG,9,MVP,summary_to_max_tokens,Repair,3,0.87
+LightRAG,9,MVP,chunk_overlap_token_size,Repair,4,0.89
+LightRAG,9,MVP,force_llm_summary_on_merge,Repair,3,0.96
+LightRAG,9,MVP,chunk_token_size,Repair,4,0.95
+LightRAG,9,MVP,entity_extract_max_gleaning,Repair,3,0.94
+LightRAG,9,MVP,llm_model_max_token_size,Repair,4,0.9
+LightRAG,9,MVP,max_parallel_insert,Repair,4,0.96
+LightRAG,9,MVP,embedding_batch_num,Repair,4,0.96
+LightRAG,9,MVP,cosine_threshold,Repair,4,0.96
+LightRAG,9,MVP,mode,Repair,5,0.97
+LightRAG,9,MVP,max_token_for_text_unit,Repair,4,0.94
+LightRAG,9,MVP,max_token_for_global_context,Repair,3,0.95
+LightRAG,9,MVP,max_token_for_local_context,Repair,3,0.95
+LightRAG,9,MVP,response_type,Repair,1,0.98
+LightRAG,9,MVP,top_k,Repair,4,0.97
+LightRAG,9,w/o prior,embedding_batch_num,Repair,4,0.94
+LightRAG,9,w/o prior,response_type,Repair,1,0.98
+LightRAG,9,w/o prior,llm_model_kwargs.option.top_k,Repair,3,0.88
+LightRAG,9,w/o prior,chunk_token_size,Retain,,0.92
+LightRAG,9,w/o prior,mode,Repair,5,0.98
+LightRAG,9,w/o prior,embedding_func_max_async,Retain,,0.94
+LightRAG,9,w/o prior,chunk_overlap_token_size,Repair,3,0.88
+LightRAG,9,w/o prior,llm_model_kwargs.option.top_p,Repair,3,0.92
+LightRAG,9,w/o prior,entity_extract_max_gleaning,Retain,,0.9
+LightRAG,9,w/o prior,llm_model_max_token_size,Retain,,0.84
+LightRAG,9,w/o prior,llm_model_kwargs.option.temperature,Repair,3,0.91
+LightRAG,9,w/o prior,top_k,Repair,4,0.96
+LightRAG,9,w/o prior,llm_model_max_async,Repair,5,0.96
+LightRAG,9,w/o prior,llm_model_name,Repair,5,0.95
+LightRAG,9,w/o prior,max_token_for_local_context,Repair,3,0.94
+LightRAG,9,w/o prior,cosine_threshold,Repair,4,0.96
+LightRAG,9,w/o prior,max_token_for_text_unit,Repair,4,0.93
+LightRAG,9,w/o prior,llm_model_kwargs.option.repeat_penalty,Retain,,0.84
+LightRAG,9,w/o prior,max_parallel_insert,Repair,4,0.94
+LightRAG,9,w/o prior,summary_to_max_tokens,Retain,,0.78
+LightRAG,9,w/o prior,force_llm_summary_on_merge,Retain,,0.91
+LightRAG,9,w/o prior,llm_model_kwargs.option.num_ctx,Repair,5,0.94
+LightRAG,9,w/o prior,max_token_for_global_context,Repair,3,0.96

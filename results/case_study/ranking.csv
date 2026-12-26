@@ -1,0 +1,24 @@
+Option,Domain prior rank,Decision,Priority score,Confidence level,Confidence-weighted LLM score,Standardized LTR score,Combined score,Final rank,Violating pairs,Share of violating pairs (%)
+llm_model_max_async,1,Retain,,0.95,,,,1,506,5.05
+embedding_func_max_async,2,Retain,,0.94,,,,2,589,5.88
+llm_model_name,3,Retain,,0.96,,,,3,541,5.40
+llm_model_kwargs.option.num_ctx,4,Retain,,0.91,,,,4,518,5.17
+mode,18,Repair,5,0.97,2.2943,1.2964,3.5907,5,501,5.00
+top_k,23,Repair,4,0.97,0.9751,1.2964,2.2715,6,439,4.38
+max_token_for_text_unit,19,Repair,4,0.94,0.9449,0.6405,1.5855,7,510,5.09
+max_parallel_insert,15,Repair,4,0.94,0.9449,0.6006,1.5455,8,530,5.29
+embedding_batch_num,16,Repair,4,0.94,0.9449,0.6006,1.5455,9,553,5.52
+llm_model_max_token_size,14,Repair,4,0.9,0.9047,0.6405,1.5453,10,521,5.20
+summary_to_max_tokens,9,Repair,3,0.86,-0.3051,0.6405,0.3354,11,565,5.64
+max_token_for_global_context,20,Repair,3,0.94,-0.3335,0.6405,0.3070,12,519,5.18
+max_token_for_local_context,21,Repair,3,0.94,-0.3335,0.6405,0.3070,13,502,5.01
+chunk_overlap_token_size,10,Repair,3,0.88,-0.3122,0.5947,0.2825,14,482,4.81
+entity_extract_max_gleaning,13,Repair,3,0.94,-0.3335,0.6006,0.2671,15,448,4.47
+cosine_threshold,17,Repair,4,0.96,0.9650,-1.0929,-0.1278,16,302,3.01
+chunk_token_size,12,Repair,4,0.94,0.9449,-1.3462,-0.4013,17,271,2.70
+llm_model_kwargs.option.temperature,8,Repair,3,0.9,-0.3193,-1.3811,-1.7004,18,301,3.00
+force_llm_summary_on_merge,11,Repair,3,0.95,-0.3370,-1.3830,-1.7201,19,322,3.21
+llm_model_kwargs.option.repeat_penalty,5,Repair,2,0.93,-1.5948,-1.3585,-2.9533,20,308,3.07
+llm_model_kwargs.option.top_k,6,Repair,2,0.9,-1.5433,-1.4188,-2.9622,21,295,2.94
+response_type,22,Retain,,0.97,,,,22,182,1.82
+llm_model_kwargs.option.top_p,7,Repair,2,0.93,-1.5948,-1.3830,-2.9778,23,319,3.18

@@ -1,0 +1,592 @@
+RAG system,Issue number,Issue type,Root cause,External system,Root cause stage,Symptom stage
+DocsGPT,1699,Configuration bug,External system adaptation bug,LLM,Initialization,Initialization
+DocsGPT,1697,Misconfiguration,,,,
+DocsGPT,1400,Misconfiguration,,,,
+DocsGPT,1340,Misconfiguration,,,,
+DocsGPT,1313,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+DocsGPT,948,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+DocsGPT,945,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Generation
+DocsGPT,938,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+DocsGPT,932,Configuration bug,External system adaptation bug,External Data Source,Indexing,Indexing
+DocsGPT,931,Misconfiguration,,,,
+DocsGPT,930,Misconfiguration,,,,
+DocsGPT,884,Configuration bug,External system adaptation bug,Database,Indexing,Indexing
+DocsGPT,833,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Generation
+DocsGPT,800,Configuration bug,External system adaptation bug,LLM,Initialization,Generation
+DocsGPT,745,Misconfiguration,,,,
+DocsGPT,562,Configuration bug,Configuration handling bug,,Initialization,Indexing
+DocsGPT,344,Misconfiguration,,,,
+DocsGPT,276,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+DocsGPT,195,Misconfiguration,,,,
+DocsGPT,179,Misconfiguration,,,,
+DocsGPT,55,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+DB-GPT,2849,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+DB-GPT,2846,Configuration bug,Configuration handling bug,,Initialization,Generation
+DB-GPT,2841,Misconfiguration,,,,
+DB-GPT,2809,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+DB-GPT,2777,Configuration bug,RAG component implementation bug,,Generation,Generation
+DB-GPT,2766,Configuration bug,RAG component implementation bug,,Generation,Generation
+DB-GPT,2764,Configuration bug,External system adaptation bug,Database,Indexing,Indexing
+DB-GPT,2751,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+DB-GPT,2741,Configuration bug,Inter-component integration bug,,Retrieval,Generation
+DB-GPT,2728,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+DB-GPT,2718,Configuration bug,Configuration handling bug,,Initialization,Initialization
+DB-GPT,2714,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+DB-GPT,2710,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+DB-GPT,2697,Configuration bug,Configuration handling bug,,Initialization,Initialization
+DB-GPT,2694,Configuration bug,Inter-component integration bug,,Generation,Generation
+DB-GPT,2689,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Generation
+DB-GPT,2637,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+DB-GPT,2636,Configuration bug,Configuration handling bug,,Initialization,Post-Retrieval Processing
+DB-GPT,2607,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+DB-GPT,2595,Configuration bug,Inter-component integration bug,,Initialization,Generation
+DB-GPT,2576,Configuration bug,Configuration handling bug,,Initialization,Initialization
+DB-GPT,2562,Configuration bug,External system adaptation bug,Database,Initialization,Generation
+DB-GPT,2554,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+DB-GPT,2495,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+DB-GPT,2475,Configuration bug,RAG component implementation bug,,Retrieval,Generation
+DB-GPT,2469,Configuration bug,External system adaptation bug,Database,Retrieval,Generation
+DB-GPT,2468,Configuration bug,Inter-component integration bug,,Indexing,Retrieval
+DB-GPT,2458,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+DB-GPT,2444,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+DB-GPT,2439,Configuration bug,External system adaptation bug,External Application,Generation,Generation
+DB-GPT,2437,Configuration bug,External system adaptation bug,Database,Indexing,Initialization
+DB-GPT,2430,Misconfiguration,,,,
+DB-GPT,2422,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+DB-GPT,2418,Configuration bug,RAG component implementation bug,,Initialization,Initialization
+DB-GPT,2417,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+DB-GPT,2415,Misconfiguration,,,,
+DB-GPT,2400,Configuration bug,RAG component implementation bug,,Initialization,Initialization
+DB-GPT,2399,Configuration bug,Inter-component integration bug,,Generation,Generation
+DB-GPT,2391,Configuration bug,Inter-component integration bug,,Initialization,Generation
+DB-GPT,2353,Misconfiguration,,,,
+DB-GPT,2344,Configuration bug,External system adaptation bug,Reranking Model,Post-Retrieval Processing,Post-Retrieval Processing
+DB-GPT,2321,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+DB-GPT,2315,Misconfiguration,,,,
+DB-GPT,2288,Configuration bug,RAG component implementation bug,,Generation,Generation
+DB-GPT,2287,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+DB-GPT,2284,Configuration bug,Configuration handling bug,,Initialization,Generation
+DB-GPT,2261,Misconfiguration,,,,
+DB-GPT,2224,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Indexing
+DB-GPT,2219,Configuration bug,RAG component implementation bug,,Generation,Generation
+DB-GPT,2214,Configuration bug,Inter-component integration bug,,Initialization,Initialization
+DB-GPT,2206,Configuration bug,RAG component implementation bug,,Generation,Generation
+DB-GPT,2184,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+DB-GPT,2163,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+DB-GPT,2140,Misconfiguration,,,,
+DB-GPT,2136,Configuration bug,RAG component implementation bug,,Generation,Generation
+DB-GPT,2116,Misconfiguration,,,,
+DB-GPT,2068,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Generation
+DB-GPT,2065,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+DB-GPT,1990,Configuration bug,Inter-component integration bug,,Initialization,Initialization
+DB-GPT,1751,Configuration bug,Configuration handling bug,,Initialization,Generation
+DB-GPT,1748,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+DB-GPT,1723,Misconfiguration,,,,
+DB-GPT,1714,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Generation
+DB-GPT,1704,Configuration bug,RAG component implementation bug,,Generation,Generation
+DB-GPT,1707,Configuration bug,Inter-component integration bug,,Retrieval,Retrieval
+DB-GPT,1669,Configuration bug,External system adaptation bug,Database,Indexing,Indexing
+DB-GPT,1660,Configuration bug,Inter-component integration bug,,Indexing,Generation
+DB-GPT,1642,Misconfiguration,,,,
+DB-GPT,1636,Configuration bug,Configuration handling bug,,Generation,Generation
+DB-GPT,1621,Misconfiguration,,,,
+DB-GPT,1600,Configuration bug,External system adaptation bug,LLM,Initialization,Generation
+DB-GPT,1581,Configuration bug,Inter-component integration bug,,Initialization,Initialization
+DB-GPT,1571,Misconfiguration,,,,
+DB-GPT,1562,Configuration bug,Configuration handling bug,,Initialization,Initialization
+DB-GPT,1546,Configuration bug,Configuration handling bug,,Initialization,Indexing
+DB-GPT,1523,Configuration bug,RAG component implementation bug,,Post-Retrieval Processing,Post-Retrieval Processing
+DB-GPT,1498,Configuration bug,Inter-component integration bug,,Retrieval,Post-Retrieval Processing
+DB-GPT,1462,Misconfiguration,,,,
+DB-GPT,1459,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+DB-GPT,1453,Misconfiguration,,,,
+DB-GPT,1441,Configuration bug,External system adaptation bug,LLM,Initialization,Initialization
+DB-GPT,1426,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+DB-GPT,1394,Misconfiguration,,,,
+DB-GPT,1390,Configuration bug,External system adaptation bug,Database,Initialization,Generation
+DB-GPT,1389,Configuration bug,External system adaptation bug,Database,Initialization,Generation
+DB-GPT,1352,Configuration bug,External system adaptation bug,Database,Initialization,Generation
+DB-GPT,1307,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+DB-GPT,1243,Configuration bug,Inter-component integration bug,,Initialization,Generation
+DB-GPT,1240,Misconfiguration,,,,
+DB-GPT,1210,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+DB-GPT,1160,Misconfiguration,,,,
+DB-GPT,1143,Configuration bug,External system adaptation bug,Network Infrastructure,Initialization,Generation
+DB-GPT,1116,Configuration bug,RAG component implementation bug,,Generation,Generation
+DB-GPT,1094,Configuration bug,Configuration handling bug,,Initialization,Initialization
+DB-GPT,1049,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Indexing
+DB-GPT,1021,Configuration bug,External system adaptation bug,Database,Initialization,Generation
+DB-GPT,968,Configuration bug,External system adaptation bug,Database,Initialization,Generation
+DB-GPT,875,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+DB-GPT,867,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+DB-GPT,863,Misconfiguration,,,,
+DB-GPT,840,Misconfiguration,,,,
+DB-GPT,827,Misconfiguration,,,,
+DB-GPT,821,Configuration bug,External system adaptation bug,LLM,Initialization,Initialization
+DB-GPT,800,Configuration bug,External system adaptation bug,Database,Indexing,Retrieval
+DB-GPT,798,Configuration bug,Configuration handling bug,,Initialization,Initialization
+DB-GPT,766,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+DB-GPT,756,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+DB-GPT,719,Configuration bug,Configuration handling bug,,Generation,Generation
+DB-GPT,660,Configuration bug,RAG component implementation bug,,Indexing,Retrieval
+DB-GPT,655,Configuration bug,Configuration handling bug,,Initialization,Initialization
+DB-GPT,654,Misconfiguration,,,,
+DB-GPT,644,Configuration bug,External system adaptation bug,LLM,Initialization,Initialization
+DB-GPT,630,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+DB-GPT,617,Configuration bug,External system adaptation bug,Network Infrastructure,Initialization,Initialization
+DB-GPT,597,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Indexing
+DB-GPT,563,Configuration bug,External system adaptation bug,LLM,Initialization,Initialization
+DB-GPT,561,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+DB-GPT,443,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+DB-GPT,301,Misconfiguration,,,,
+DB-GPT,252,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,9089,Misconfiguration,,,,
+RAGFlow,8965,Misconfiguration,,,,
+RAGFlow,8960,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Initialization
+RAGFlow,8926,Misconfiguration,,,,
+RAGFlow,8909,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,8840,Misconfiguration,,,,
+RAGFlow,8804,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,8719,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,8630,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,8656,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,8602,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,8588,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,8556,Misconfiguration,,,,
+RAGFlow,8503,Configuration bug,RAG component implementation bug,,Indexing,Initialization
+RAGFlow,8497,Misconfiguration,,,,
+RAGFlow,8467,Configuration bug,Inter-component integration bug,,Generation,Generation
+RAGFlow,8462,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,8455,Configuration bug,External system adaptation bug,Embedding Model,Initialization,Indexing
+RAGFlow,8443,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,8419,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+RAGFlow,8369,Configuration bug,Configuration handling bug,,Generation,Generation
+RAGFlow,8360,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+RAGFlow,8319,Misconfiguration,,,,
+RAGFlow,8297,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,8227,Configuration bug,RAG component implementation bug,,Indexing,Initialization
+RAGFlow,8226,Misconfiguration,,,,
+RAGFlow,8208,Configuration bug,Inter-component integration bug,,Initialization,Indexing
+RAGFlow,8193,Misconfiguration,,,,
+RAGFlow,8189,Configuration bug,External system adaptation bug,LLM,Query Transformation,Query Transformation
+RAGFlow,8143,Configuration bug,Configuration handling bug,,Initialization,Generation
+RAGFlow,8134,Configuration bug,Inter-component integration bug,,Indexing,Retrieval
+RAGFlow,8109,Configuration bug,Configuration handling bug,,Indexing,Indexing
+RAGFlow,8097,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,8059,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,8057,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,8033,Configuration bug,RAG component implementation bug,,Generation,Generation
+RAGFlow,8025,Misconfiguration,,,,
+RAGFlow,7980,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+RAGFlow,7952,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,7908,Configuration bug,Inter-component integration bug,,Retrieval,Retrieval
+RAGFlow,7897,Configuration bug,RAG component implementation bug,,Generation,Generation
+RAGFlow,7879,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,7868,Misconfiguration,,,,
+RAGFlow,7830,Configuration bug,RAG component implementation bug,,Generation,Generation
+RAGFlow,7824,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,7803,Misconfiguration,,,,
+RAGFlow,7791,Configuration bug,Configuration handling bug,,Generation,Generation
+RAGFlow,7790,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,7725,Configuration bug,RAG component implementation bug,,Retrieval,Retrieval
+RAGFlow,7702,Misconfiguration,,,,
+RAGFlow,7667,Misconfiguration,,,,
+RAGFlow,7644,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+RAGFlow,7592,Configuration bug,RAG component implementation bug,,Retrieval,Retrieval
+RAGFlow,7567,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,7556,Misconfiguration,,,,
+RAGFlow,7542,Misconfiguration,,,,
+RAGFlow,7518,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,7466,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,7449,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Indexing
+RAGFlow,7428,Configuration bug,Inter-component integration bug,,Initialization,Initialization
+RAGFlow,7412,Configuration bug,Configuration handling bug,,Initialization,Query Transformation
+RAGFlow,7387,Configuration bug,Resource provisioning and orchestration bug,,Indexing,Indexing
+RAGFlow,7371,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,7347,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,7321,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,7282,Misconfiguration,,,,
+RAGFlow,7277,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,7249,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,7237,Misconfiguration,,,,
+RAGFlow,7198,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,7184,Configuration bug,RAG component implementation bug,,Retrieval,Retrieval
+RAGFlow,7153,Misconfiguration,,,,
+RAGFlow,7095,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,7019,Misconfiguration,,,,
+RAGFlow,6945,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,6931,Configuration bug,External system adaptation bug,LLM,Generation,Initialization
+RAGFlow,6862,Misconfiguration,,,,
+RAGFlow,6835,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,6803,Configuration bug,External system adaptation bug,LLM,Indexing,Indexing
+RAGFlow,6786,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,6784,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,6752,Configuration bug,Inter-component integration bug,,Initialization,Retrieval
+RAGFlow,6741,Configuration bug,RAG component implementation bug,,Post-Retrieval Processing,Post-Retrieval Processing
+RAGFlow,6685,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,6653,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,6624,Configuration bug,External system adaptation bug,Database,Indexing,Indexing
+RAGFlow,6607,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+RAGFlow,6584,Configuration bug,Resource provisioning and orchestration bug,,Generation,Generation
+RAGFlow,6570,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,6491,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,6308,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,6066,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+RAGFlow,6031,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,5839,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,5761,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,5713,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,5700,Misconfiguration,,,,
+RAGFlow,5600,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,5575,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,5418,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,5382,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,5346,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Indexing
+RAGFlow,5261,Configuration bug,RAG component implementation bug,,Post-Retrieval Processing,Initialization
+RAGFlow,5166,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,4968,Configuration bug,RAG component implementation bug,,Post-Retrieval Processing,Post-Retrieval Processing
+RAGFlow,4918,Configuration bug,RAG component implementation bug,,Retrieval,Initialization
+RAGFlow,4885,Configuration bug,RAG component implementation bug,,Generation,Generation
+RAGFlow,4749,Configuration bug,External system adaptation bug,Database,Indexing,Indexing
+RAGFlow,4678,Misconfiguration,,,,
+RAGFlow,4664,Configuration bug,Resource provisioning and orchestration bug,,Indexing,Indexing
+RAGFlow,4647,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+RAGFlow,4633,Configuration bug,External system adaptation bug,LLM,Indexing,Indexing
+RAGFlow,4567,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Initialization
+RAGFlow,4464,Configuration bug,External system adaptation bug,External Application,Retrieval,Retrieval
+RAGFlow,4379,Configuration bug,RAG component implementation bug,,Initialization,Initialization
+RAGFlow,4374,Misconfiguration,,,,
+RAGFlow,4331,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,4278,Misconfiguration,,,,
+RAGFlow,4230,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,4189,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,4180,Configuration bug,RAG component implementation bug,,Indexing,Initialization
+RAGFlow,4164,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+RAGFlow,4163,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+RAGFlow,4160,Configuration bug,External system adaptation bug,Database,Retrieval,Retrieval
+RAGFlow,4141,Configuration bug,External system adaptation bug,Database,Retrieval,Retrieval
+RAGFlow,4126,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,4124,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+RAGFlow,4122,Misconfiguration,,,,
+RAGFlow,4120,Configuration bug,External system adaptation bug,Database,Initialization,Indexing
+RAGFlow,4109,Configuration bug,External system adaptation bug,Database,Retrieval,Retrieval
+RAGFlow,4003,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,3910,Configuration bug,External system adaptation bug,Database,Retrieval,Retrieval
+RAGFlow,3905,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,3883,Configuration bug,Inter-component integration bug,,Indexing,Retrieval
+RAGFlow,3820,Configuration bug,External system adaptation bug,Embedding Model,Initialization,Initialization
+RAGFlow,3816,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Retrieval
+RAGFlow,3814,Configuration bug,Configuration handling bug,,Initialization,Indexing
+RAGFlow,3811,Configuration bug,External system adaptation bug,Database,Initialization,Retrieval
+RAGFlow,3799,Misconfiguration,,,,
+RAGFlow,3772,Configuration bug,RAG component implementation bug,,Initialization,Initialization
+RAGFlow,3729,Configuration bug,External system adaptation bug,Database,Indexing,Initialization
+RAGFlow,3700,Configuration bug,External system adaptation bug,Reranking Model,Post-Retrieval Processing,Initialization
+RAGFlow,3696,Configuration bug,External system adaptation bug,Database,Query Transformation,Retrieval
+RAGFlow,3679,Configuration bug,External system adaptation bug,Database,Indexing,Initialization
+RAGFlow,3657,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+RAGFlow,3623,Configuration bug,External system adaptation bug,Database,Retrieval,Retrieval
+RAGFlow,3596,Configuration bug,External system adaptation bug,Database,Retrieval,Retrieval
+RAGFlow,3570,Configuration bug,RAG component implementation bug,,Initialization,Generation
+RAGFlow,3538,Configuration bug,RAG component implementation bug,,Retrieval,Retrieval
+RAGFlow,3384,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,3308,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,3299,Configuration bug,External system adaptation bug,LLM,Indexing,Indexing
+RAGFlow,3273,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,3263,Configuration bug,External system adaptation bug,LLM,Generation,Initialization
+RAGFlow,3253,Configuration bug,RAG component implementation bug,,Initialization,Initialization
+RAGFlow,3173,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Retrieval
+RAGFlow,3153,Configuration bug,Inter-component integration bug,,Retrieval,Retrieval
+RAGFlow,3151,Configuration bug,Inter-component integration bug,,Retrieval,Retrieval
+RAGFlow,3024,Misconfiguration,,,,
+RAGFlow,2997,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Retrieval
+RAGFlow,2948,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,2794,Configuration bug,RAG component implementation bug,,Initialization,Initialization
+RAGFlow,2765,Misconfiguration,,,,
+RAGFlow,2749,Configuration bug,External system adaptation bug,LLM,Initialization,Initialization
+RAGFlow,2739,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,2720,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,2575,Configuration bug,RAG component implementation bug,,Post-Retrieval Processing,Post-Retrieval Processing
+RAGFlow,2552,Configuration bug,RAG component implementation bug,,Post-Retrieval Processing,Post-Retrieval Processing
+RAGFlow,2545,Configuration bug,Inter-component integration bug,,Query Transformation,Retrieval
+RAGFlow,2506,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,2463,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+RAGFlow,2402,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+RAGFlow,2362,Configuration bug,RAG component implementation bug,,Query Transformation,Retrieval
+RAGFlow,2359,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,2270,Configuration bug,External system adaptation bug,LLM,Indexing,Indexing
+RAGFlow,2231,Configuration bug,Configuration handling bug,,Post-Retrieval Processing,Post-Retrieval Processing
+RAGFlow,2198,Configuration bug,External system adaptation bug,LLM,Indexing,Indexing
+RAGFlow,2085,Configuration bug,Inter-component integration bug,,Indexing,Initialization
+RAGFlow,2053,Misconfiguration,,,,
+RAGFlow,1968,Configuration bug,Configuration handling bug,,Initialization,Initialization
+RAGFlow,1958,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+RAGFlow,1861,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,1848,Configuration bug,RAG component implementation bug,,Generation,Initialization
+RAGFlow,1835,Configuration bug,RAG component implementation bug,,Initialization,Indexing
+RAGFlow,1800,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,1769,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,1726,Configuration bug,External system adaptation bug,External Data Source,Initialization,Initialization
+RAGFlow,1704,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,1627,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,1522,Configuration bug,External system adaptation bug,Reranking Model,Post-Retrieval Processing,Initialization
+RAGFlow,1475,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,1472,Configuration bug,Configuration handling bug,,Generation,Generation
+RAGFlow,1436,Misconfiguration,,,,
+RAGFlow,1407,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,1403,Misconfiguration,,,,
+RAGFlow,1402,Configuration bug,RAG component implementation bug,,Initialization,Initialization
+RAGFlow,1395,Configuration bug,Configuration handling bug,,Post-Retrieval Processing,Post-Retrieval Processing
+RAGFlow,1340,Configuration bug,RAG component implementation bug,,Generation,Generation
+RAGFlow,1288,Configuration bug,Resource provisioning and orchestration bug,,Indexing,Initialization
+RAGFlow,1250,Misconfiguration,,,,
+RAGFlow,1210,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,1159,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,995,Misconfiguration,,,,
+RAGFlow,994,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,991,Configuration bug,Inter-component integration bug,,Post-Retrieval Processing,Post-Retrieval Processing
+RAGFlow,980,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,963,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,922,Configuration bug,Configuration handling bug,,Indexing,Indexing
+RAGFlow,834,Configuration bug,RAG component implementation bug,,Indexing,Retrieval
+RAGFlow,651,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,509,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+RAGFlow,502,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,477,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,436,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,423,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+RAGFlow,265,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+RAGFlow,209,Configuration bug,Configuration handling bug,,Initialization,Initialization
+FastGPT,4906,Configuration bug,External system adaptation bug,External Data Source,Indexing,Indexing
+FastGPT,4879,Misconfiguration,,,,
+FastGPT,4846,Misconfiguration,,,,
+FastGPT,4840,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,4829,Configuration bug,RAG component implementation bug,,Query Transformation,Generation
+FastGPT,4770,Misconfiguration,,,,
+FastGPT,4738,Misconfiguration,,,,
+FastGPT,4653,Misconfiguration,,,,
+FastGPT,4481,Configuration bug,RAG component implementation bug,,Generation,Generation
+FastGPT,4255,Configuration bug,External system adaptation bug,Reranking Model,Post-Retrieval Processing,Post-Retrieval Processing
+FastGPT,4034,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,4023,Misconfiguration,,,,
+FastGPT,3835,Misconfiguration,,,,
+FastGPT,3793,Misconfiguration,,,,
+FastGPT,3791,Misconfiguration,,,,
+FastGPT,3705,Configuration bug,Configuration handling bug,,Initialization,Initialization
+FastGPT,3695,Configuration bug,External system adaptation bug,Database,Initialization,Retrieval
+FastGPT,3694,Configuration bug,External system adaptation bug,Reranking Model,Post-Retrieval Processing,Initialization
+FastGPT,3474,Misconfiguration,,,,
+FastGPT,3017,Misconfiguration,,,,
+FastGPT,2942,Misconfiguration,,,,
+FastGPT,2929,Misconfiguration,,,,
+FastGPT,2918,Configuration bug,RAG component implementation bug,,Generation,Generation
+FastGPT,2899,Configuration bug,RAG component implementation bug,,Generation,Generation
+FastGPT,2895,Configuration bug,External system adaptation bug,Database,Indexing,Retrieval
+FastGPT,2780,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,2770,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,2662,Misconfiguration,,,,
+FastGPT,2519,Misconfiguration,,,,
+FastGPT,2416,Misconfiguration,,,,
+FastGPT,2289,Misconfiguration,,,,
+FastGPT,2105,Misconfiguration,,,,
+FastGPT,1933,Misconfiguration,,,,
+FastGPT,1823,Configuration bug,External system adaptation bug,LLM,Query Transformation,Query Transformation
+FastGPT,1811,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,1772,Configuration bug,Configuration handling bug,,Initialization,Initialization
+FastGPT,1719,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,1704,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+FastGPT,1700,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,1668,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,1641,Misconfiguration,,,,
+FastGPT,1628,Misconfiguration,,,,
+FastGPT,1616,Misconfiguration,,,,
+FastGPT,1600,Misconfiguration,,,,
+FastGPT,1596,Configuration bug,External system adaptation bug,LLM,Query Transformation,Query Transformation
+FastGPT,1571,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+FastGPT,1560,Misconfiguration,,,,
+FastGPT,1532,Configuration bug,External system adaptation bug,LLM,Query Transformation,Query Transformation
+FastGPT,1514,Misconfiguration,,,,
+FastGPT,1462,Misconfiguration,,,,
+FastGPT,1460,Misconfiguration,,,,
+FastGPT,1449,Configuration bug,External system adaptation bug,LLM,Query Transformation,Query Transformation
+FastGPT,1335,Misconfiguration,,,,
+FastGPT,1271,Misconfiguration,,,,
+FastGPT,1253,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,1188,Misconfiguration,,,,
+FastGPT,1156,Misconfiguration,,,,
+FastGPT,1085,Misconfiguration,,,,
+FastGPT,1038,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,1032,Misconfiguration,,,,
+FastGPT,961,Configuration bug,External system adaptation bug,Reranking Model,Post-Retrieval Processing,Post-Retrieval Processing
+FastGPT,937,Misconfiguration,,,,
+FastGPT,882,Misconfiguration,,,,
+FastGPT,829,Misconfiguration,,,,
+FastGPT,776,Configuration bug,RAG component implementation bug,,Post-Retrieval Processing,Post-Retrieval Processing
+FastGPT,760,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+FastGPT,691,Misconfiguration,,,,
+FastGPT,652,Configuration bug,Configuration handling bug,,Initialization,Initialization
+FastGPT,647,Misconfiguration,,,,
+FastGPT,637,Misconfiguration,,,,
+FastGPT,614,Misconfiguration,,,,
+FastGPT,586,Misconfiguration,,,,
+FastGPT,515,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+FastGPT,338,Configuration bug,Configuration handling bug,,Initialization,Query Transformation
+Obsidian-copilot,1604,Misconfiguration,,,,
+Obsidian-copilot,1596,Configuration bug,Configuration handling bug,,Initialization,Initialization
+Obsidian-copilot,1591,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+Obsidian-copilot,1563,Configuration bug,Configuration handling bug,,Initialization,Generation
+Obsidian-copilot,1422,Configuration bug,Configuration handling bug,,Query Transformation,Generation
+Obsidian-copilot,1392,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+Obsidian-copilot,1367,Misconfiguration,,,,
+Obsidian-copilot,1270,Misconfiguration,,,,
+Obsidian-copilot,1247,Configuration bug,Configuration handling bug,,Initialization,Initialization
+Obsidian-copilot,1233,Configuration bug,Configuration handling bug,,Initialization,Initialization
+Obsidian-copilot,1161,Misconfiguration,,,,
+Obsidian-copilot,1138,Misconfiguration,,,,
+Obsidian-copilot,1011,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+Obsidian-copilot,986,Misconfiguration,,,,
+Obsidian-copilot,822,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+Obsidian-copilot,755,Misconfiguration,,,,
+Obsidian-copilot,745,Misconfiguration,,,,
+Obsidian-copilot,739,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Initialization
+Obsidian-copilot,705,Misconfiguration,,,,
+Obsidian-copilot,670,Configuration bug,Configuration handling bug,,Generation,Generation
+Obsidian-copilot,640,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+Obsidian-copilot,609,Configuration bug,Configuration handling bug,,Initialization,Generation
+Obsidian-copilot,475,Configuration bug,RAG component implementation bug,,Indexing,Generation
+Obsidian-copilot,461,Configuration bug,External system adaptation bug,Network Infrastructure,Initialization,Generation
+Obsidian-copilot,360,Configuration bug,External system adaptation bug,Network Infrastructure,Initialization,Generation
+Obsidian-copilot,340,Misconfiguration,,,,
+Obsidian-copilot,335,Misconfiguration,,,,
+Obsidian-copilot,256,Misconfiguration,,,,
+Obsidian-copilot,144,Misconfiguration,,,,
+Obsidian-copilot,129,Misconfiguration,,,,
+Obsidian-copilot,118,Configuration bug,Configuration handling bug,,Initialization,Generation
+Obsidian-copilot,104,Configuration bug,Configuration handling bug,,Generation,Generation
+Obsidian-copilot,73,Misconfiguration,,,,
+Obsidian-copilot,37,Configuration bug,Configuration handling bug,,Initialization,Initialization
+Obsidian-copilot,7,Misconfiguration,,,,
+GraphRAG,1982,Misconfiguration,,,,
+GraphRAG,1977,Misconfiguration,,,,
+GraphRAG,1970,Configuration bug,RAG component implementation bug,,Retrieval,Retrieval
+GraphRAG,1936,Configuration bug,RAG component implementation bug,,Post-Retrieval Processing,Post-Retrieval Processing
+GraphRAG,1876,Configuration bug,Configuration handling bug,,Indexing,Indexing
+GraphRAG,1859,Misconfiguration,,,,
+GraphRAG,1825,Configuration bug,Configuration handling bug,,Indexing,Indexing
+GraphRAG,1806,Misconfiguration,,,,
+GraphRAG,1804,Configuration bug,RAG component implementation bug,,Retrieval,Retrieval
+GraphRAG,1725,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+GraphRAG,1715,Configuration bug,External system adaptation bug,LLM,Indexing,Indexing
+GraphRAG,1710,Configuration bug,External system adaptation bug,LLM,Indexing,Indexing
+GraphRAG,1673,Configuration bug,External system adaptation bug,LLM,Initialization,Generation
+GraphRAG,1657,Misconfiguration,,,,
+GraphRAG,1642,Configuration bug,Inter-component integration bug,,Indexing,Retrieval
+GraphRAG,1637,Misconfiguration,,,,
+GraphRAG,1620,Configuration bug,External system adaptation bug,LLM,Initialization,Indexing
+GraphRAG,1601,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+GraphRAG,1557,Misconfiguration,,,,
+GraphRAG,1538,Configuration bug,RAG component implementation bug,,Initialization,Initialization
+GraphRAG,1506,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+GraphRAG,1499,Configuration bug,Configuration handling bug,,Initialization,Initialization
+GraphRAG,1481,Configuration bug,Configuration handling bug,,Initialization,Indexing
+GraphRAG,1476,Misconfiguration,,,,
+GraphRAG,1472,Configuration bug,External system adaptation bug,LLM,Initialization,Indexing
+GraphRAG,1432,Configuration bug,Configuration handling bug,,Retrieval,Retrieval
+GraphRAG,1430,Configuration bug,RAG component implementation bug,,Retrieval,Retrieval
+GraphRAG,1417,Configuration bug,Inter-component integration bug,,Retrieval,Retrieval
+GraphRAG,1410,Configuration bug,Inter-component integration bug,,Indexing,Retrieval
+GraphRAG,1390,Configuration bug,Inter-component integration bug,,Indexing,Indexing
+GraphRAG,1384,Misconfiguration,,,,
+GraphRAG,1382,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+GraphRAG,1367,Configuration bug,External system adaptation bug,LLM,Query Transformation,Query Transformation
+GraphRAG,1355,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+GraphRAG,1335,Configuration bug,Inter-component integration bug,,Indexing,Retrieval
+GraphRAG,1208,Configuration bug,Resource provisioning and orchestration bug,,Indexing,Indexing
+GraphRAG,1173,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+GraphRAG,1137,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+GraphRAG,1136,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+GraphRAG,1135,Configuration bug,Configuration handling bug,,Initialization,Initialization
+GraphRAG,1085,Misconfiguration,,,,
+GraphRAG,1080,Configuration bug,Configuration handling bug,,Initialization,Initialization
+GraphRAG,946,Configuration bug,Configuration handling bug,,Initialization,Initialization
+GraphRAG,871,Configuration bug,Configuration handling bug,,Indexing,Indexing
+GraphRAG,813,Configuration bug,RAG component implementation bug,,Retrieval,Retrieval
+GraphRAG,796,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+GraphRAG,793,Configuration bug,Configuration handling bug,,Initialization,Indexing
+GraphRAG,789,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+GraphRAG,776,Configuration bug,External system adaptation bug,LLM,Indexing,Indexing
+GraphRAG,770,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+GraphRAG,676,Configuration bug,Configuration handling bug,,Initialization,Indexing
+GraphRAG,674,Configuration bug,Configuration handling bug,,Initialization,Indexing
+GraphRAG,615,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+GraphRAG,613,Configuration bug,Configuration handling bug,,Initialization,Initialization
+GraphRAG,599,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+GraphRAG,498,Misconfiguration,,,,
+GraphRAG,492,Configuration bug,External system adaptation bug,Embedding Model,Initialization,Indexing
+GraphRAG,489,Configuration bug,Configuration handling bug,,Initialization,Initialization
+GraphRAG,479,Misconfiguration,,,,
+GraphRAG,466,Configuration bug,External system adaptation bug,Embedding Model,Initialization,Indexing
+GraphRAG,383,Configuration bug,Configuration handling bug,,Initialization,Generation
+GraphRAG,379,Configuration bug,Configuration handling bug,,Initialization,Initialization
+GraphRAG,367,Configuration bug,Configuration handling bug,,Initialization,Indexing
+GraphRAG,55,Configuration bug,Configuration handling bug,,Initialization,Initialization
+HippoRAG,123,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+HippoRAG,121,Misconfiguration,,,,
+HippoRAG,76,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+HippoRAG,53,Misconfiguration,,,,
+HippoRAG,31,Configuration bug,Configuration handling bug,,Initialization,Retrieval
+HippoRAG,15,Misconfiguration,,,,
+HippoRAG,6,Misconfiguration,,,,
+Quivr,2794,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+Quivr,2784,Configuration bug,RAG component implementation bug,,Indexing,Indexing
+Quivr,2782,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+Quivr,2777,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+Quivr,2631,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+Quivr,2599,Misconfiguration,,,,
+Quivr,2486,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Indexing
+Quivr,2397,Misconfiguration,,,,
+Quivr,2384,Configuration bug,Configuration handling bug,,Initialization,Indexing
+Quivr,2356,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Retrieval
+Quivr,2270,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+Quivr,2267,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+Quivr,2263,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Retrieval
+Quivr,2204,Configuration bug,External system adaptation bug,LLM,Generation,Generation
+Quivr,2056,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Generation
+Quivr,1690,Configuration bug,Configuration handling bug,,Generation,Generation
+Quivr,1553,Configuration bug,RAG component implementation bug,,Generation,Generation
+Quivr,1393,Misconfiguration,,,,
+Quivr,1392,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+Quivr,1363,Misconfiguration,,,,
+Quivr,1248,Misconfiguration,,,,
+Quivr,502,Configuration bug,External system adaptation bug,Database,Indexing,Indexing
+PrivateGPT,2138,Misconfiguration,,,,
+PrivateGPT,1044,Configuration bug,Configuration handling bug,,Initialization,Generation
+PrivateGPT,1040,Configuration bug,External system adaptation bug,Database,Indexing,Indexing
+PrivateGPT,1028,Misconfiguration,,,,
+PrivateGPT,990,Configuration bug,External system adaptation bug,Database,Indexing,Indexing
+PrivateGPT,943,Configuration bug,Configuration handling bug,,Initialization,Generation
+PrivateGPT,931,Configuration bug,Resource provisioning and orchestration bug,,Initialization,Generation
+PrivateGPT,918,Configuration bug,External system adaptation bug,LLM,Initialization,Generation
+PrivateGPT,869,Configuration bug,External system adaptation bug,Database,Initialization,Initialization
+PrivateGPT,844,Configuration bug,External system adaptation bug,LLM,Initialization,Generation
+PrivateGPT,621,Misconfiguration,,,,
+PrivateGPT,567,Configuration bug,External system adaptation bug,LLM,Initialization,Initialization
+PrivateGPT,566,Configuration bug,Inter-component integration bug,,Generation,Generation
+PrivateGPT,565,Misconfiguration,,,,
+PrivateGPT,564,Misconfiguration,,,,
+PrivateGPT,559,Misconfiguration,,,,
+PrivateGPT,557,Misconfiguration,,,,
+PrivateGPT,538,Configuration bug,Resource provisioning and orchestration bug,,Generation,Generation
+PrivateGPT,517,Misconfiguration,,,,
+PrivateGPT,491,Misconfiguration,,,,
+PrivateGPT,468,Misconfiguration,,,,
+PrivateGPT,466,Configuration bug,Inter-component integration bug,,Generation,Generation
+PrivateGPT,461,Misconfiguration,,,,
+PrivateGPT,459,Misconfiguration,,,,
+PrivateGPT,394,Misconfiguration,,,,
+PrivateGPT,368,Misconfiguration,,,,
+PrivateGPT,351,Misconfiguration,,,,
+PrivateGPT,316,Configuration bug,Resource provisioning and orchestration bug,,Generation,Generation
+PrivateGPT,250,Misconfiguration,,,,
+PrivateGPT,220,Configuration bug,External system adaptation bug,Embedding Model,Indexing,Initialization
+PrivateGPT,218,Configuration bug,Inter-component integration bug,,Generation,Generation

@@ -1,0 +1,10 @@
+RAG system,Retrieved issues,Closed issues,Configuration issues,Configuration bugs,Options,Initialization,Indexing,Query transformation,Retrieval,Post-retrieval processing,Generation
+RAGFlow,1417,685,217,183,178,28,95,3,9,13,30
+DB-GPT,812,559,120,98,94,18,33,0,4,5,34
+FastGPT,494,412,74,33,31,3,4,7,1,6,10
+GraphRAG,195,152,64,52,60,22,25,0,8,1,4
+Obsidian-copilot,564,353,35,19,24,6,6,1,0,0,11
+PrivateGPT,255,225,31,15,11,2,3,0,1,0,5
+Quivr,283,282,22,17,18,7,5,0,0,0,6
+DocsGPT,332,318,21,12,8,1,5,0,1,0,1
+HippoRAG,86,75,7,3,6,0,4,0,1,0,1

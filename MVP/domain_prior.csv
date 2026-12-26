@@ -1,0 +1,19 @@
+Feature,Finding,Description,Coefficient
+f1,1,Initialization,0.20232558139534884
+f2,1,Indexing,0.4186046511627907
+f3,1,Query transformation,0.02558139534883721
+f4,1,Retrieval,0.05813953488372093
+f5,1,Post-retrieval processing,0.05813953488372093
+f6,1,Generation,0.2372093023255814
+f7,2,Configuration handling,0.22453703703703703
+f8,2,RAG component implementation,0.22916666666666666
+f9,2,Inter-component integration,0.10648148148148148
+f10,2,LLM,0.1597222222222222
+f11,2,Database,0.11342592592592593
+f12,2,Embedding model,0.06018518518518518
+f13,2,External data source,0.006944444444444444
+f14,2,Network infrastructure,0.009259259259259259
+f15,2,External application,0.004629629629629629
+f16,2,Reranking model,0.013888888888888888
+f17,2,Resource provisioning and orchestration,0.07175925925925926
+f18,3,Cross-stage influence,0.37906976744186044

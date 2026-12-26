@@ -1,0 +1,324 @@
+{
+  "llm_model_max_async": {
+    "description": "Maximum concurrent LLM calls. Wraps llm_model_func with priority_limit_async_func_call in __post_init__, and entity extraction uses asyncio.Semaphore(llm_model_max_async). Too high can overwhelm the LLM server; too low serializes indexing. Env: MAX_ASYNC (default 4).",
+    "schema": {
+      "domain_size": 8,
+      "type": "int",
+      "range_norm": 1.076922911242629,
+      "sample_values": [
+        3.0,
+        6.5,
+        10.0
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nllm_model_max_async: int = field(default=int(os.getenv(\"MAX_ASYNC\", 4)))\nself.llm_model_func = priority_limit_async_func_call(self.llm_model_max_async)(\n    partial(self.llm_model_func, hashing_kv=hashing_kv, **self.llm_model_kwargs)\n)\n\n# lightrag/operate.py\nllm_model_max_async = global_config.get(\"llm_model_max_async\", 4)\nsemaphore = asyncio.Semaphore(llm_model_max_async)"
+  },
+  "embedding_func_max_async": {
+    "description": "Caps concurrent embedding_func calls via priority_limit_async_func_call during LightRAG.__post_init__. Limits embedding concurrency under indexing/query load; too high stresses embedding server; too low slows indexing. Env: EMBEDDING_FUNC_MAX_ASYNC (default 16).",
+    "schema": {
+      "domain_size": 25,
+      "type": "int",
+      "range_norm": 1.199999940000003,
+      "sample_values": [
+        8.0,
+        20.0,
+        32.0
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nembedding_func_max_async: int = field(\n    default=int(os.getenv(\"EMBEDDING_FUNC_MAX_ASYNC\", 16))\n)\n\"\"\"Maximum number of concurrent embedding function calls.\"\"\"\n\n# __post_init__\nself.embedding_func = priority_limit_async_func_call(\n    self.embedding_func_max_async\n)(self.embedding_func)"
+  },
+  "llm_model_name": {
+    "description": "Selects which LLM backend model name LightRAG uses for all generation calls (entity extraction, summarization, and final answer). Stored on LightRAG.llm_model_name and injected into llm_model_func via hashing_kv.global_config; Ollama/HF/OpenAI adapters read it at call time. Wrong or unavailable names cause API failures or empty extractions; interacts with llm_model_kwargs (host/options) and llm_mo",
+    "schema": {
+      "domain_size": 5,
+      "type": "enum",
+      "sample_values": [
+        "gemma3:12b",
+        "llama3.1:8b",
+        "deepseek-r1:14b",
+        "qwen3:14b",
+        "qwen3:8b"
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nllm_model_name: str = field(default=\"gpt-4o-mini\")\n\"\"\"Name of the LLM model used for generating responses.\"\"\"\n\n# lightrag/llm/ollama.py\nasync def ollama_model_complete(...):\n    model_name = kwargs[\"hashing_kv\"].global_config[\"llm_model_name\"]\n    return await _ollama_model_if_cache(model_name, prompt, ...)"
+  },
+  "llm_model_kwargs.option.num_ctx": {
+    "description": "Ollama context window size (options.num_ctx) passed via llm_model_kwargs. Must fit prompts built from retrieved context + history; API server often sets num_ctx from MAX_TOKENS. Too small truncates/fails long RAG prompts; too large increases memory and latency. Documented in README for Modelfile and API.",
+    "schema": {
+      "domain_size": 1024,
+      "type": "int",
+      "range_norm": 0.6556328324697975,
+      "sample_values": [
+        20488.0,
+        30482.0,
+        40473.0
+      ]
+    },
+    "code": "# examples/lightrag_ollama_demo.py / sampling\nllm_model_kwargs={\n    \"host\": ...,\n    \"options\": {\"num_ctx\": 8192},\n}\n\n# lightrag/api/lightrag_server.py (ollama/lollms)\nllm_model_kwargs={\n    \"host\": args.llm_binding_host,\n    \"options\": {\"num_ctx\": args.max_tokens},\n    ...\n}\n\n# forwarded to ollama.AsyncClient.chat(model=..., messages=..., **kwargs)"
+  },
+  "llm_model_kwargs.option.repeat_penalty": {
+    "description": "Penalty for repeating tokens during LLM decoding (Ollama/lollms options). lollms default 0.8. Higher values reduce repetition in extractions/answers but may hurt fluency; sampling harness sometimes removes it for non-generation tasks. Part of llm_model_kwargs.options forwarded to the backend.",
+    "schema": {
+      "domain_size": 1024,
+      "type": "float",
+      "range_norm": 0.49955336190363026,
+      "sample_values": [
+        0.900412437,
+        1.2001278165,
+        1.499940822
+      ]
+    },
+    "code": "# lightrag/llm/lollms.py\n\"repeat_penalty\": kwargs.get(\"repeat_penalty\", 0.8),\n\"repeat_last_n\": kwargs.get(\"repeat_last_n\", 40),\n\n# sampling/lightrag_run.py\ndel rag_init_config[\"llm_model_kwargs\"][\"options\"][\"repeat_penalty\"]\n# options dict otherwise passed to Ollama chat"
+  },
+  "llm_model_kwargs.option.top_k": {
+    "description": "LLM decoding top-k (keep only top-k tokens at each step), via llm_model_kwargs.options — NOT QueryParam.top_k retrieval. In lollms default 50; for Ollama it is options.top_k. Extreme values can destabilize generation or interact badly with temperature/top_p/num_ctx under load (noted in sampling/lightrag_run.py).",
+    "schema": {
+      "domain_size": 76,
+      "type": "int",
+      "range_norm": 1.764705840830451,
+      "sample_values": [
+        5.0,
+        42.5,
+        80.0
+      ]
+    },
+    "code": "# IMPORTANT: distinct from QueryParam.top_k (retrieval)\n# lightrag/llm/lollms.py\n\"top_k\": kwargs.get(\"top_k\", 50),\n\"top_p\": kwargs.get(\"top_p\", 0.95),\n\n# sampling/lightrag_run.py comment:\n# todo: 当同时调整top_k, top p, num_ctx, repeat_penalty 程序跑不动\nllm_model_kwargs={\n    \"options\": rag_init_config[\"llm_model_kwargs\"][\"options\"],\n}"
+  },
+  "llm_model_kwargs.option.top_p": {
+    "description": "Nucleus sampling probability mass for LLM generation, carried in llm_model_kwargs/options to the LLM binding (e.g. lollms top_p default 0.95; Ollama options.top_p). Restricts token candidates during decoding; interacts with temperature and sampling top_k. Does not affect vector retrieval.",
+    "schema": {
+      "domain_size": 1024,
+      "type": "float",
+      "range_norm": 1.997356556105443,
+      "sample_values": [
+        0.000631515,
+        0.500157147,
+        0.999625669
+      ]
+    },
+    "code": "# lightrag/llm/lollms.py\nrequest_data = {\n    ...\n    \"temperature\": kwargs.get(\"temperature\", 0.1),\n    \"top_k\": kwargs.get(\"top_k\", 50),\n    \"top_p\": kwargs.get(\"top_p\", 0.95),\n    \"repeat_penalty\": kwargs.get(\"repeat_penalty\", 0.8),\n}\n\n# Ollama: llm_model_kwargs[\"options\"] forwarded to ollama.AsyncClient.chat(**kwargs)"
+  },
+  "llm_model_kwargs.option.temperature": {
+    "description": "LLM sampling temperature passed through LightRAG.llm_model_kwargs (for Ollama typically under options) into the model complete function. Higher temperature increases randomness of extractions and answers; low values make outputs more deterministic. Env.example TEMPERATURE=0; lollms default 0.1. Affects generation quality/stability, not retrieval ranking.",
+    "schema": {
+      "domain_size": 1024,
+      "type": "float",
+      "range_norm": 1.425596593556794,
+      "sample_values": [
+        0.200862216,
+        0.7002360085,
+        1.19911771
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nllm_model_kwargs: dict[str, Any] = field(default_factory=dict)\nself.llm_model_func = priority_limit_async_func_call(...)(\n    partial(self.llm_model_func, hashing_kv=hashing_kv, **self.llm_model_kwargs)\n)\n\n# lightrag/llm/lollms.py request_data\n\"temperature\": kwargs.get(\"temperature\", 0.1),\n\n# sampling/lightrag_run.py passes options dict into ollama kwargs"
+  },
+  "summary_to_max_tokens": {
+    "description": "Target/max token budget for entity/relation descriptions after merge summarization (MAX_TOKEN_SUMMARY). Used alongside llm_model_max_token_size when building summarize prompts; controls how compact merged KG descriptions become. Default DEFAULT_MAX_TOKEN_SUMMARY=500.",
+    "schema": {
+      "domain_size": 715,
+      "type": "int",
+      "range_norm": 1.1990407654691595,
+      "sample_values": [
+        250.0,
+        625.5,
+        1000.0
+      ]
+    },
+    "code": "# lightrag/constants.py\nDEFAULT_MAX_TOKEN_SUMMARY = 500\n\n# lightrag/lightrag.py\nsummary_to_max_tokens: int = field(\n    default=get_env_value(\"MAX_TOKEN_SUMMARY\", DEFAULT_MAX_TOKEN_SUMMARY, int)\n)\n\n# lightrag/operate.py\nsummary_max_tokens = global_config[\"summary_to_max_tokens\"]\nllm_max_tokens = global_config[\"llm_model_max_token_size\"]"
+  },
+  "chunk_overlap_token_size": {
+    "description": "Number of overlapping tokens between consecutive chunks to preserve cross-boundary context during indexing. Higher overlap increases redundancy and embedding volume; zero/low overlap risks cutting entities or relations at boundaries. Env: CHUNK_OVERLAP_SIZE (default 100).",
+    "schema": {
+      "domain_size": 151,
+      "type": "int",
+      "range_norm": 1.1999999904,
+      "sample_values": [
+        50.0,
+        125.0,
+        200.0
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nchunk_overlap_token_size: int = field(\n    default=int(os.getenv(\"CHUNK_OVERLAP_SIZE\", 100))\n)\n\"\"\"Number of overlapping tokens between consecutive text chunks to preserve context.\"\"\"\n\n# passed with chunk_token_size into chunking_func (lightrag.py ~955-956)"
+  },
+  "force_llm_summary_on_merge": {
+    "description": "When merging duplicate entity/relation description fragments, if fragment count >= this threshold, LightRAG forces an LLM summarization instead of simple concatenation. Lower values trigger more LLM merges (cost/latency); high values may leave oversized descriptions. Default from FORCE_LLM_SUMMARY_ON_MERGE / DEFAULT_FORCE_LLM_SUMMARY_ON_MERGE=6.",
+    "schema": {
+      "domain_size": 13,
+      "type": "int",
+      "range_norm": 1.3333331851852017,
+      "sample_values": [
+        3.0,
+        9.0,
+        15.0
+      ]
+    },
+    "code": "# lightrag/constants.py\nDEFAULT_FORCE_LLM_SUMMARY_ON_MERGE = 6\n\n# lightrag/operate.py (_merge_nodes_then_upsert)\nforce_llm_summary_on_merge = global_config[\"force_llm_summary_on_merge\"]\nnum_fragment = description.count(GRAPH_FIELD_SEP) + 1\nif num_fragment > 1:\n    if num_fragment >= force_llm_summary_on_merge:\n        description = await _handle_entity_relation_summary(...)"
+  },
+  "chunk_token_size": {
+    "description": "Maximum tokens per text chunk when LightRAG splits documents during indexing. Passed into chunking_func together with chunk_overlap_token_size; larger chunks reduce chunk count but raise embedding/LLM cost and may dilute entity extraction; too small fragments break entity/relation continuity. Env override: CHUNK_SIZE (default 1200).",
+    "schema": {
+      "domain_size": 892,
+      "type": "int",
+      "range_norm": 0.8574490883476604,
+      "sample_values": [
+        800.0,
+        1399.5,
+        2000.0
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nchunk_token_size: int = field(default=int(os.getenv(\"CHUNK_SIZE\", 1200)))\n\n# use site in document processing\nfor dp in self.chunking_func(\n    self.tokenizer,\n    status_doc.content,\n    split_by_character,\n    split_by_character_only,\n    self.chunk_overlap_token_size,\n    self.chunk_token_size,\n):"
+  },
+  "entity_extract_max_gleaning": {
+    "description": "Maximum number of extra LLM 'gleaning' rounds after the initial entity/relation extraction on each chunk. Each round may discover new entities/edges; loop can early-stop if the model says no more. Higher values raise LLM call count and latency; too low may miss entities in ambiguous text. Default 1.",
+    "schema": {
+      "domain_size": 4,
+      "type": "int",
+      "range_norm": 1.1999995200001918,
+      "sample_values": [
+        1.0,
+        2.5,
+        4.0
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nentity_extract_max_gleaning: int = field(default=1)\n\"\"\"Maximum number of entity extraction attempts for ambiguous content.\"\"\"\n\n# lightrag/operate.py\nentity_extract_max_gleaning = global_config[\"entity_extract_max_gleaning\"]\nfor now_glean_index in range(entity_extract_max_gleaning):\n    glean_result = await use_llm_func_with_cache(continue_prompt, ...)\n    ...\n    if if_loop_result != \"yes\":\n        break"
+  },
+  "llm_model_max_token_size": {
+    "description": "Token budget used when truncating entity/relation descriptions before LLM summarization (tokenizer.decode(tokens[:llm_max_tokens])). Also used by API server as Ollama num_ctx when binding is ollama/lollms. Oversized values may exceed model context; undersized truncates merge inputs. Env: MAX_TOKENS (default 32768).",
+    "schema": {
+      "domain_size": 1024,
+      "type": "int",
+      "range_norm": 1.1993945903134755,
+      "sample_values": [
+        8193.0,
+        20482.0,
+        32759.0
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nllm_model_max_token_size: int = field(default=int(os.getenv(\"MAX_TOKENS\", 32768)))\n\n# lightrag/operate.py _handle_entity_relation_summary\nllm_max_tokens = global_config[\"llm_model_max_token_size\"]\nsummary_max_tokens = global_config[\"summary_to_max_tokens\"]\nuse_description = tokenizer.decode(tokens[:llm_max_tokens])\n\n# api server maps max_tokens into ollama options.num_ctx"
+  },
+  "max_parallel_insert": {
+    "description": "Maximum number of documents processed in parallel during the indexing pipeline. Implemented as asyncio.Semaphore(self.max_parallel_insert) around per-document chunking/extraction. Higher values speed multi-doc ingest but multiply LLM/embedding load; docs recommend less than MAX_ASYNC/2. Env: MAX_PARALLEL_INSERT (default 2).",
+    "schema": {
+      "domain_size": 13,
+      "type": "int",
+      "range_norm": 1.3333331851852017,
+      "sample_values": [
+        3.0,
+        9.0,
+        15.0
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nmax_parallel_insert: int = field(default=int(os.getenv(\"MAX_PARALLEL_INSERT\", 2)))\n\"\"\"Maximum number of parallel insert operations.\"\"\"\n\nsemaphore = asyncio.Semaphore(self.max_parallel_insert)\nasync def process_document(...):\n    async with semaphore:\n        chunks = { ... for dp in self.chunking_func(...) }"
+  },
+  "embedding_batch_num": {
+    "description": "Batch size for embedding computations in vector storages. NanoVectorDB and other backends set _max_batch_size from global_config['embedding_batch_num'] and slice content lists before calling embedding_func. Larger batches improve throughput but may OOM or hit provider limits; small batches increase round-trips. Env: EMBEDDING_BATCH_NUM (default 32).",
+    "schema": {
+      "domain_size": 49,
+      "type": "int",
+      "range_norm": 1.1999999700000008,
+      "sample_values": [
+        16.0,
+        40.0,
+        64.0
+      ]
+    },
+    "code": "# lightrag/lightrag.py\nembedding_batch_num: int = field(default=int(os.getenv(\"EMBEDDING_BATCH_NUM\", 32)))\n\n# lightrag/kg/nano_vector_db_impl.py\nself._max_batch_size = self.global_config[\"embedding_batch_num\"]\nbatches = [\n    contents[i : i + self._max_batch_size]\n    for i in range(0, len(contents), self._max_batch_size)\n]\nembedding_tasks = [self.embedding_func(batch) for batch in batches]"
+  },
+  "cosine_threshold": {
+    "description": "Minimum cosine similarity for accepting vector-retrieved nodes/edges/chunks. LightRAG.cosine_better_than_threshold (env COSINE_THRESHOLD, default 0.2) is copied into vector_db_storage_cls_kwargs and enforced in NanoVectorDBStorage.query via better_than_threshold. Higher threshold filters more aggressively (may empty context); lower admits noisier neighbors. Experiment cfg maps cosine_threshold -> ",
+    "schema": {
+      "domain_size": 1024,
+      "type": "float",
+      "range_norm": 1.9992053775154806,
+      "sample_values": [
+        3.3e-05,
+        0.299998062,
+        0.599792738
+      ]
+    },
+    "code": "# lightrag/lightrag.py\ncosine_better_than_threshold: float = field(\n    default=float(os.getenv(\"COSINE_THRESHOLD\", 0.2))\n)\nself.vector_db_storage_cls_kwargs = {\n    \"cosine_better_than_threshold\": self.cosine_better_than_threshold,\n    **self.vector_db_storage_cls_kwargs,\n}\n\n# lightrag/kg/nano_vector_db_impl.py\nresults = client.query(\n    query=embedding,\n    top_k=top_k,\n    better_than_threshold=self.cosine_better_than_threshold,\n)"
+  },
+  "mode": {
+    "description": "Query-time retrieval strategy on QueryParam.mode: local (entity-centric), global (relation-centric), hybrid (both), naive (vector chunks only), mix (KG+vector), bypass (skip retrieval). Routes into different operate.py query paths in LightRAG.aquery. Wrong mode changes context composition and answer quality without changing the index.",
+    "schema": {
+      "domain_size": 4,
+      "type": "enum",
+      "sample_values": [
+        "hybrid",
+        "local",
+        "global",
+        "naive"
+      ]
+    },
+    "code": "# lightrag/base.py\n@dataclass\nclass QueryParam:\n    mode: Literal[\"local\", \"global\", \"hybrid\", \"naive\", \"mix\", \"bypass\"] = \"global\"\n\n# lightrag/lightrag.py aquery\nif param.mode in [\"local\", \"global\", \"hybrid\", \"mix\"]:\n    ...  # kg_query paths\nelif param.mode == \"naive\":\n    ...  # naive_query\nelif param.mode == \"bypass\":\n    ...\nelse:\n    raise ValueError(f\"Unknown mode {param.mode}\")"
+  },
+  "max_token_for_text_unit": {
+    "description": "Maximum tokens allowed for retrieved text chunks when building query context. After vector retrieval, chunks are truncated with truncate_list_by_token_size(..., max_token_size=query_param.max_token_for_text_unit). Too small drops evidence; too large bloats prompts. Env: MAX_TOKEN_TEXT_CHUNK (default 4000).",
+    "schema": {
+      "domain_size": 1017,
+      "type": "int",
+      "range_norm": 1.0001250466424596,
+      "sample_values": [
+        2000.0,
+        3998.5,
+        5999.0
+      ]
+    },
+    "code": "# lightrag/base.py\nmax_token_for_text_unit: int = int(os.getenv(\"MAX_TOKEN_TEXT_CHUNK\", \"4000\"))\n\"\"\"Maximum number of tokens allowed for each retrieved text chunk.\"\"\"\n\n# lightrag/operate.py (naive/kg paths)\nmaybe_trun_chunks = truncate_list_by_token_size(\n    ...,\n    max_token_size=query_param.max_token_for_text_unit,\n)"
+  },
+  "max_token_for_global_context": {
+    "description": "Token budget for relationship descriptions in global/hybrid retrieval. Relations are truncated via truncate_list_by_token_size with max_token_for_global_context before prompt assembly. Controls how much edge/relation text enters the LLM. Env: MAX_TOKEN_RELATION_DESC (default 4000).",
+    "schema": {
+      "domain_size": 1011,
+      "type": "int",
+      "range_norm": 0.9992499997501876,
+      "sample_values": [
+        2003.0,
+        4000.0,
+        6000.0
+      ]
+    },
+    "code": "# lightrag/base.py\nmax_token_for_global_context: int = int(\n    os.getenv(\"MAX_TOKEN_RELATION_DESC\", \"4000\")\n)\n\"\"\"Maximum number of tokens allocated for relationship descriptions in global retrieval.\"\"\"\n\n# lightrag/operate.py\nall_edges_data = truncate_list_by_token_size(\n    ...,\n    max_token_size=query_param.max_token_for_global_context,\n)"
+  },
+  "max_token_for_local_context": {
+    "description": "Token budget for entity descriptions in local/hybrid retrieval. Entity node texts are truncated with max_token_for_local_context before building the local context. Env: MAX_TOKEN_ENTITY_DESC (default 4000).",
+    "schema": {
+      "domain_size": 1020,
+      "type": "int",
+      "range_norm": 0.9995001247189452,
+      "sample_values": [
+        2000.0,
+        4001.0,
+        5999.0
+      ]
+    },
+    "code": "# lightrag/base.py\nmax_token_for_local_context: int = int(os.getenv(\"MAX_TOKEN_ENTITY_DESC\", \"4000\"))\n\"\"\"Maximum number of tokens allocated for entity descriptions in local retrieval.\"\"\"\n\n# lightrag/operate.py\nnode_datas = truncate_list_by_token_size(\n    ...,\n    max_token_size=query_param.max_token_for_local_context,\n)\n# log: Truncate entities ... (max tokens:{query_param.max_token_for_local_context})"
+  },
+  "response_type": {
+    "description": "Instructs the answer format injected into the RAG system prompt as {response_type} (e.g. Multiple Paragraphs, Single Paragraph, Bullet Points). Does not change retrieval; only steers LLM output style/length. Default 'Multiple Paragraphs'.",
+    "schema": {
+      "domain_size": 3,
+      "type": "enum",
+      "sample_values": [
+        "Multiple Paragraphs",
+        "Single Paragraph",
+        "Bullet Points"
+      ]
+    },
+    "code": "# lightrag/base.py\nresponse_type: str = \"Multiple Paragraphs\"\n\"\"\"Defines the response format. Examples: 'Multiple Paragraphs', 'Single Paragraph', 'Bullet Points'.\"\"\"\n\n# lightrag/operate.py kg_query\nsys_prompt = sys_prompt_temp.format(\n    context_data=context,\n    response_type=query_param.response_type,\n    history=history_context,\n    user_prompt=user_prompt,\n)"
+  },
+  "top_k": {
+    "description": "Retrieval top-k on QueryParam: number of entities (local) or relationships (global) / chunks (naive) fetched from vector stores before context truncation. Distinct from LLM sampling top_k in llm_model_kwargs.options. Higher k increases recall and prompt size; interacts with cosine_threshold and max_token_* caps. Env: TOP_K (default 60).",
+    "schema": {
+      "domain_size": 71,
+      "type": "int",
+      "range_norm": 1.07692306035503,
+      "sample_values": [
+        30.0,
+        65.0,
+        100.0
+      ]
+    },
+    "code": "# lightrag/base.py\ntop_k: int = int(os.getenv(\"TOP_K\", \"60\"))\n\"\"\"Number of top items to retrieve. Represents entities in 'local' mode and relationships in 'global' mode.\"\"\"\n\n# lightrag/operate.py\nresults = await entities_vdb.query(\n    query, top_k=query_param.top_k, ids=query_param.ids\n)\n# Vector DB: client.query(..., top_k=top_k, better_than_threshold=...)"
+  }
+}

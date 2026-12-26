@@ -1,0 +1,212 @@
+{
+  "embedding_temperature": {
+    "description": "Temperature kwarg for TrackedOllamaEmbeddings in the html_rag pipeline (indexing + query embedding). Separate from chat_temperature and from HTML pruner models (EMBED_MODEL / GEN_MODEL HuggingFace paths). Applied when constructing the embedding client before create_vectorstore.",
+    "schema": {
+      "domain_size": 1000,
+      "type": "float",
+      "range_norm": 0.4993222285373806,
+      "sample_values": [
+        0.600338279,
+        0.8000308395,
+        0.99981196
+      ]
+    },
+    "code": "# htmlrag1.py NewConfig + run_fidelity_evaluation\nembedding_temperature = 0.8\nembedding_model = TrackedOllamaEmbeddings(\n    base_url=config.OLLAMA_BASE_URL,\n    model=config.EMBEDDING_MODEL,\n    temperature=config.embedding_temperature,\n    top_k=config.embedding_top_k,\n    num_ctx=config.embedding_num_ctx,\n    repeat_penalty=config.embedding_repeat_penalty\n)"
+  },
+  "embedding_repeat_penalty": {
+    "description": "Ollama repeat_penalty for the embedding client in html_rag. Forwarded alongside embedding temperature/top_k/num_ctx when constructing TrackedOllamaEmbeddings. Distinct from chat_repeat_penalty.",
+    "schema": {
+      "domain_size": 1000,
+      "type": "float",
+      "range_norm": 0.3632061320624763,
+      "sample_values": [
+        0.900357764,
+        1.1000072315,
+        1.299887499
+      ]
+    },
+    "code": "# htmlrag1.py\nembedding_repeat_penalty = 1.1\nembedding_model = TrackedOllamaEmbeddings(\n    ...,\n    repeat_penalty=config.embedding_repeat_penalty\n)"
+  },
+  "embedding_top_k": {
+    "description": "Ollama sampling top_k for TrackedOllamaEmbeddings in html_rag. Sampling-side knob only — not retrieval neighbor count (RETRIEVER_K) and not chat sampling top_k. Default 0; search space explores 0..49.",
+    "schema": {
+      "domain_size": 50,
+      "type": "int",
+      "range_norm": 1.9999999183673502,
+      "sample_values": [
+        0.0,
+        24.5,
+        49.0
+      ]
+    },
+    "code": "# htmlrag1.py\nembedding_top_k = 0\nembedding_model = TrackedOllamaEmbeddings(\n    ...,\n    top_k=config.embedding_top_k,  # sampling; NOT retriever k\n    num_ctx=config.embedding_num_ctx,\n    ...\n)"
+  },
+  "embedding_num_ctx": {
+    "description": "Ollama num_ctx for the embedding client in html_rag. Limits embedding context for chunk/query vectors after HTML has been pruned and chunked. Independent of MAX_CONTEXT_WINDOW_EMBED (HTML pruner token budget) and of chat_num_ctx.",
+    "schema": {
+      "domain_size": 981,
+      "type": "int",
+      "range_norm": 1.198280913772893,
+      "sample_values": [
+        1026.0,
+        2559.5,
+        4093.0
+      ]
+    },
+    "code": "# htmlrag1.py\nembedding_num_ctx = 2048\nembedding_model = TrackedOllamaEmbeddings(\n    ...,\n    num_ctx=config.embedding_num_ctx,\n    repeat_penalty=config.embedding_repeat_penalty\n)"
+  },
+  "CHUNK_SIZE": {
+    "description": "Character budget for sentence-based chunk_text after HTML pruning. In build_docs, cleaned HTML strings are split with chunk_text(cleaned, config.CHUNK_SIZE, config.CHUNK_OVERLAP) before vector indexing. Larger sizes yield fewer, longer docs; smaller sizes increase index cardinality. Interacts with CHUNK_OVERLAP and with prior HTML pruning windows that shrink the text being chunked.",
+    "schema": {
+      "domain_size": 727,
+      "type": "int",
+      "range_norm": 1.199374509461494,
+      "sample_values": [
+        256.0,
+        639.5,
+        1023.0
+      ]
+    },
+    "code": "# htmlrag1.py NewConfig + build_docs use site\nclass NewConfig(Config):\n    CHUNK_SIZE = 512\n    CHUNK_OVERLAP = 128\n\ncleaned = clean_html_rag(result['html'], questions, config)\nchunks = chunk_text(cleaned, config.CHUNK_SIZE, config.CHUNK_OVERLAP)\n\ndef chunk_text(text, chunk_size=512, overlap=128):\n    sentences = re.split(r'(?<=[.!?])\\s+', text)\n    ...\n    if len(current_chunk) + len(sentence) <= chunk_size:\n        current_chunk += sentence + ' '"
+  },
+  "CHUNK_OVERLAP": {
+    "description": "Character overlap copied from the previous chunk into the next inside chunk_text when packing sentences. Preserves boundary context after HTML pruning/chunking, at the cost of duplicated characters in the index. Must stay coherent with CHUNK_SIZE.",
+    "schema": {
+      "domain_size": 96,
+      "type": "int",
+      "range_norm": 1.1949685384280688,
+      "sample_values": [
+        32.0,
+        79.5,
+        127.0
+      ]
+    },
+    "code": "# htmlrag1.py\nCHUNK_OVERLAP = 128\nchunks = chunk_text(cleaned, config.CHUNK_SIZE, config.CHUNK_OVERLAP)\n\ndef chunk_text(text, chunk_size=512, overlap=128):\n    ...\n    if overlap > 0 and chunks:\n        overlap_text = chunks[-1][-overlap:]\n        current_chunk = overlap_text + ' ' + current_chunk"
+  },
+  "MAX_CONTEXT_WINDOW_GEN": {
+    "description": "Context/token budget for gen_html_pruner.prune_HTML on the generation-pruner path. Final HTML length after dual-stage pruning is strongly influenced by this cap before chunk_text indexing. Distinct from chat_num_ctx (answer LLM window) and from MAX_CONTEXT_WINDOW_EMBED (embed-pruner budget).",
+    "schema": {
+      "domain_size": 729,
+      "type": "int",
+      "range_norm": 1.199374509461494,
+      "sample_values": [
+        256.0,
+        639.5,
+        1023.0
+      ]
+    },
+    "code": "# htmlrag1.py\nMAX_CONTEXT_WINDOW_GEN = 1024\nfinal_pruned_html = gen_html_pruner.prune_HTML(\n    pruned_html,\n    block_tree,\n    block_rankings,\n    chat_tokenizer,\n    config.MAX_CONTEXT_WINDOW_GEN\n)"
+  },
+  "MAX_NODE_WORDS_EMBED": {
+    "description": "Word-count cap for HTML DOM nodes when building the block tree on the embedding-pruner path inside clean_html_rag. Passed as max_node_words=config.MAX_NODE_WORDS_EMBED to build_block_tree before EmbedHTMLPruner ranking/pruning. Smaller values split the DOM more aggressively; larger values keep coarser blocks. This is the embed-path cap — gen-path uses MAX_NODE_WORDS_GEN.",
+    "schema": {
+      "domain_size": 96,
+      "type": "int",
+      "range_norm": 1.1949685384280688,
+      "sample_values": [
+        32.0,
+        79.5,
+        127.0
+      ]
+    },
+    "code": "# htmlrag1.py NewConfig + clean_html_rag (embed path)\nMAX_NODE_WORDS_EMBED = 128\nblock_tree, simplified_html = build_block_tree(\n    simplified_html,\n    max_node_words=config.MAX_NODE_WORDS_EMBED,\n    zh_char=config.LANGUAGE\n)\nblock_rankings = embed_html_pruner.calculate_block_rankings(...)\npruned_html = embed_html_pruner.prune_HTML(\n    simplified_html, block_tree, block_rankings, chat_tokenizer,\n    config.MAX_CONTEXT_WINDOW_EMBED)\n\n# html_utils.py\ndef build_block_tree(html, max_node_words=512, zh_char=False):\n    # split DOM until subtree word_count <= max_node_words"
+  },
+  "MAX_NODE_WORDS_GEN": {
+    "description": "Word-count cap for rebuild_block_tree on the generation-pruner path inside clean_html_rag (after embed pruning, CUDA path). Passed to build_block_tree(..., max_node_words=config.MAX_NODE_WORDS_GEN) before GenHTMLPruner ranking. Typically smaller than the embed-path cap to produce finer blocks for LLM-based HTML pruning. Skipped when CUDA is unavailable (CPU fallback returns embed-pruned HTML).",
+    "schema": {
+      "domain_size": 48,
+      "type": "int",
+      "range_norm": 1.1898733875981422,
+      "sample_values": [
+        16.0,
+        39.5,
+        63.0
+      ]
+    },
+    "code": "# htmlrag1.py clean_html_rag (gen path)\nMAX_NODE_WORDS_GEN = 64\nif device != 'cuda':\n    return pruned_html  # skip gen prune\nblock_tree, pruned_html = build_block_tree(\n    pruned_html,\n    max_node_words=config.MAX_NODE_WORDS_GEN,\n    zh_char=config.LANGUAGE\n)\nblock_rankings = gen_html_pruner.calculate_block_rankings(...)\nfinal_pruned_html = gen_html_pruner.prune_HTML(\n    ..., config.MAX_CONTEXT_WINDOW_GEN)"
+  },
+  "MAX_CONTEXT_WINDOW_EMBED": {
+    "description": "Token/context budget passed to embed_html_pruner.prune_HTML after block rankings are computed on the embedding path. Controls how much HTML survives embedding-based pruning before optional gen-model pruning. Too small drops relevant blocks; too large leaves noisy HTML for later chunking. Distinct from Ollama embedding_num_ctx.",
+    "schema": {
+      "domain_size": 732,
+      "type": "int",
+      "range_norm": 1.199374509461494,
+      "sample_values": [
+        256.0,
+        639.5,
+        1023.0
+      ]
+    },
+    "code": "# htmlrag1.py\nMAX_CONTEXT_WINDOW_EMBED = 2048\npruned_html = embed_html_pruner.prune_HTML(\n    simplified_html,\n    block_tree,\n    block_rankings,\n    chat_tokenizer,\n    config.MAX_CONTEXT_WINDOW_EMBED\n)"
+  },
+  "chat_repeat_penalty": {
+    "description": "Ollama repeat_penalty for TrackedChatOllama in html_rag answer generation. Applied only on the chat path; embedding_repeat_penalty and HTML pruner models are unaffected.",
+    "schema": {
+      "domain_size": 1000,
+      "type": "float",
+      "range_norm": 0.33295875098550176,
+      "sample_values": [
+        1.000379158,
+        1.200092035,
+        1.399960636
+      ]
+    },
+    "code": "# htmlrag1.py\nchat_repeat_penalty = 1.2\nllm = TrackedChatOllama(\n    ...,\n    repeat_penalty=config.chat_repeat_penalty,\n    seed=1\n)"
+  },
+  "chat_temperature": {
+    "description": "Sampling temperature for TrackedChatOllama answer generation in html_rag after retrieval over pruned HTML chunks. Separate from embedding_temperature and from the HTML-Pruner generation model (GEN_MODEL) used earlier for structure pruning.",
+    "schema": {
+      "domain_size": 1000,
+      "type": "float",
+      "range_norm": 0.9991170397744544,
+      "sample_values": [
+        0.200242001,
+        0.4001025265,
+        0.599992252
+      ]
+    },
+    "code": "# htmlrag1.py\nchat_temperature = 0.4\nllm = TrackedChatOllama(\n    base_url=config.OLLAMA_BASE_URL,\n    model=config.LLM_MODEL,\n    temperature=config.chat_temperature,\n    top_k=config.chat_top_k,\n    num_ctx=config.chat_num_ctx,\n    repeat_penalty=config.chat_repeat_penalty,\n    seed=1\n)"
+  },
+  "chat_num_ctx": {
+    "description": "Ollama num_ctx for the chat LLM that answers questions over retrieved HTML chunks. Must accommodate prompt + retrieved passages; interacts with RETRIEVER_K and CHUNK_SIZE. Not the same as MAX_CONTEXT_WINDOW_GEN (HTML pruner token budget during cleaning).",
+    "schema": {
+      "domain_size": 994,
+      "type": "int",
+      "range_norm": 1.1989452092589226,
+      "sample_values": [
+        2049.0,
+        5119.5,
+        8187.0
+      ]
+    },
+    "code": "# htmlrag1.py\nchat_num_ctx = 4096\nllm = TrackedChatOllama(\n    ...,\n    num_ctx=config.chat_num_ctx,\n    repeat_penalty=config.chat_repeat_penalty,\n    seed=1\n)"
+  },
+  "chat_top_k": {
+    "description": "Ollama sampling top_k for chat generation in html_rag. Limits decoding candidates when producing answers. Must not be confused with RETRIEVER_K (retrieval) or embedding_top_k (embed sampling).",
+    "schema": {
+      "domain_size": 40,
+      "type": "int",
+      "range_norm": 0.9873417471559052,
+      "sample_values": [
+        20.0,
+        39.5,
+        59.0
+      ]
+    },
+    "code": "# htmlrag1.py\nchat_top_k = 40\nllm = TrackedChatOllama(\n    ...,\n    top_k=config.chat_top_k,  # generation sampling, NOT retriever k\n    num_ctx=config.chat_num_ctx,\n    ...\n)"
+  },
+  "RETRIEVER_K": {
+    "description": "Similarity-search neighbor count when building the retriever from the HTML-aware vectorstore: search_kwargs={'k': config.RETRIEVER_K}. Controls how many pruned/chunked HTML passages are fed to the chat LLM. Distinct from Ollama sampling top_k on embedding/chat clients.",
+    "schema": {
+      "domain_size": 7,
+      "type": "int",
+      "range_norm": 0.9999998333333611,
+      "sample_values": [
+        3.0,
+        6.0,
+        9.0
+      ]
+    },
+    "code": "# htmlrag1.py\nRETRIEVER_K = 5\nvectorstore = create_vectorstore(config, all_docs, embedding_model)\nretriever = vectorstore.as_retriever(\n    search_type='similarity',\n    search_kwargs={'k': config.RETRIEVER_K}\n)"
+  }
+}

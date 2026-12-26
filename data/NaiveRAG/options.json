@@ -1,0 +1,170 @@
+{
+  "embedding_top_k": {
+    "description": "Ollama sampling top_k for the embedding client (TrackedOllamaEmbeddings), limiting candidate tokens during embed-side sampling. Do NOT confuse with RETRIEVER_K (retrieval neighbor count) or chat_top_k (chat generation sampling). Unusual values may change embedding stochasticity and thus nearest-neighbor rankings.",
+    "schema": {
+      "domain_size": 90,
+      "type": "int",
+      "range_norm": 1.6330274929719726,
+      "sample_values": [
+        10.0,
+        54.5,
+        99.0
+      ]
+    },
+    "code": "# naiverag.py\nembedding_top_k = 0\nembedding_model = TrackedOllamaEmbeddings(\n    base_url=config.OLLAMA_BASE_URL,\n    model=config.EMBEDDING_MODEL,\n    temperature=config.embedding_temperature,\n    top_k=config.embedding_top_k,  # sampling top_k, NOT retriever k\n    num_ctx=config.embedding_num_ctx,\n    repeat_penalty=config.embedding_repeat_penalty\n)"
+  },
+  "embedding_repeat_penalty": {
+    "description": "Ollama repeat_penalty forwarded to TrackedOllamaEmbeddings. Penalizes token repetition during embedding-side inference if supported by the backend. Interacts with embedding_temperature/top_k; this is NOT the chat-side repeat_penalty used by TrackedChatOllama.",
+    "schema": {
+      "domain_size": 1000,
+      "type": "float",
+      "range_norm": 0.49955388820507324,
+      "sample_values": [
+        0.9005028381879729,
+        1.1999223511186101,
+        1.499929213787336
+      ]
+    },
+    "code": "# naiverag.py\nembedding_repeat_penalty = 1.1\nembedding_model = TrackedOllamaEmbeddings(\n    ...,\n    repeat_penalty=config.embedding_repeat_penalty\n)"
+  },
+  "embedding_num_ctx": {
+    "description": "Context-window size (num_ctx) for the Ollama embedding model. Caps how much chunk/query text the embedder can attend to when producing vectors. Too small truncates long chunks and harms retrieval; too large increases memory/latency during indexing. Separate from chat_num_ctx used at generation time.",
+    "schema": {
+      "domain_size": 925,
+      "type": "int",
+      "range_norm": 1.1984374990637205,
+      "sample_values": [
+        513.0,
+        1280.0,
+        2047.0
+      ]
+    },
+    "code": "# naiverag.py\nembedding_num_ctx = 2048\nembedding_model = TrackedOllamaEmbeddings(\n    base_url=config.OLLAMA_BASE_URL,\n    model=config.EMBEDDING_MODEL,\n    temperature=config.embedding_temperature,\n    top_k=config.embedding_top_k,\n    num_ctx=config.embedding_num_ctx,\n    repeat_penalty=config.embedding_repeat_penalty\n)"
+  },
+  "embedding_temperature": {
+    "description": "Ollama embedding-client sampling temperature passed into TrackedOllamaEmbeddings when building the vector index and later encoding queries. Affects stochasticity of embedding vectors (if the backend honors temperature for embeddings). Distinct from chat_temperature used by TrackedChatOllama for answer generation. Extreme values can destabilize similarity search rankings.",
+    "schema": {
+      "domain_size": 1000,
+      "type": "float",
+      "range_norm": 1.998834818578542,
+      "sample_values": [
+        0.0001202628973423,
+        0.500021509000141,
+        0.9995826639598266
+      ]
+    },
+    "code": "# naiverag.py Config + indexing use site\nembedding_temperature = 0.8\nembedding_model = TrackedOllamaEmbeddings(\n    base_url=config.OLLAMA_BASE_URL,\n    model=config.EMBEDDING_MODEL,\n    temperature=config.embedding_temperature,\n    top_k=config.embedding_top_k,\n    num_ctx=config.embedding_num_ctx,\n    repeat_penalty=config.embedding_repeat_penalty\n)"
+  },
+  "Database_type": {
+    "description": "Selects the vector-store backend used when indexing and retrieving chunks. In run_all.py the search space encodes Database_type as an integer (1=duckdb, 2=chroma, 3=faiss); ExperimentRunner.create_config_from_params maps that integer onto create_duckdb_config / create_chroma_config / create_faiss_config, which set Config.DATABASE_TYPE. utils.create_vectorstore then branches on DATABASE_TYPE to con",
+    "schema": {
+      "domain_size": 3,
+      "type": "int",
+      "range_norm": 0.99999950000025,
+      "sample_values": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    },
+    "code": "# run_all.py — search space + factory mapping\nself.search_param_ranges = {\"Database_type\": [1, 2, 3]}  # 1=duckdb,2=chroma,3=faiss\ndb_type = search_params.get('Database_type', 1)\nif db_type == 1: config = create_duckdb_config()\nelif db_type == 2: config = create_chroma_config()\nelif db_type == 3: config = create_faiss_config()\n\n# naiverag.py factories\ndef create_duckdb_config():\n    config = Config(); config.DATABASE_TYPE = 'duckdb'; return config\n\n# utils.py — use site\ndef create_vectorstore(config, docs, embedding_model):\n    if config.DATABASE_TYPE == 'chroma':\n        return Chroma.from_documents(documents=docs, embedding=embedding_model)\n    elif config.DATABASE_TYPE == 'faiss':\n        return FAISS.from_documents(documents=docs, embedding=embedding_model)\n    elif config.DATABASE_TYPE == 'duckdb':\n        return DuckDB.from_documents(documents=docs, embedding=embedding_model)\n    e"
+  },
+  "CHUNK_SIZE": {
+    "description": "Word/token chunk length passed to word_chunker.chunk_documents_by_words (chonkie.TokenChunker with tokenizer='word') during indexing. Larger chunks reduce the number of vectors but coarsen retrieval granularity and raise per-chunk embedding cost; smaller chunks increase index size and retrieval noise. Interacts with CHUNK_OVERLAP: overlap must stay below chunk_size or chunks become mostly redundan",
+    "schema": {
+      "domain_size": 944,
+      "type": "int",
+      "range_norm": 1.5546874986504446,
+      "sample_values": [
+        256.0,
+        1152.0,
+        2047.0
+      ]
+    },
+    "code": "# naiverag.py Config default + use in run_rag_evaluation\nclass Config:\n    CHUNK_SIZE = 1024\n    CHUNK_OVERLAP = 128\n\ndocuments = chunk_documents_by_words(\n    input_path=config.CONTEXT_INPUT_PATH,\n    output_path=config.CONTEXT_OUTPUT_PATH,\n    chunk_size=config.CHUNK_SIZE,\n    chunk_overlap=config.CHUNK_OVERLAP)\n\n# word_chunker.py\nchunker = chonkie.TokenChunker(\n    tokenizer='word',\n    chunk_size=chunk_size,\n    chunk_overlap=chunk_overlap)"
+  },
+  "CHUNK_OVERLAP": {
+    "description": "Number of overlapping words between consecutive chunks in chunk_documents_by_words / TokenChunker. Overlap preserves boundary context so answers spanning chunk edges are less likely to be missed, but increases duplicate tokens, embedding work, and index size. Must be coordinated with CHUNK_SIZE; very large overlap relative to chunk size can explode corpus size.",
+    "schema": {
+      "domain_size": 224,
+      "type": "int",
+      "range_norm": 1.5540069578117983,
+      "sample_values": [
+        32.0,
+        143.5,
+        255.0
+      ]
+    },
+    "code": "# naiverag.py\nCHUNK_OVERLAP = 128\ndocuments = chunk_documents_by_words(\n    input_path=config.CONTEXT_INPUT_PATH,\n    output_path=config.CONTEXT_OUTPUT_PATH,\n    chunk_size=config.CHUNK_SIZE,\n    chunk_overlap=config.CHUNK_OVERLAP)\n\n# word_chunker.py\nchunker = chonkie.TokenChunker(\n    tokenizer='word',\n    chunk_size=chunk_size,\n    chunk_overlap=chunk_overlap)"
+  },
+  "chat_temperature": {
+    "description": "Sampling temperature for TrackedChatOllama used to generate answers (and not for the LLM-as-judge instance, which is constructed without these kwargs). Higher temperature increases answer diversity/risk of hallucination; near-zero makes outputs more deterministic. Separate from embedding_temperature.",
+    "schema": {
+      "domain_size": 1000,
+      "type": "float",
+      "range_norm": 1.996645863247885,
+      "sample_values": [
+        0.0004011416298996,
+        0.5002180874396305,
+        0.9991615132838698
+      ]
+    },
+    "code": "# naiverag.py\nchat_temperature = 0.4\nllm = TrackedChatOllama(\n    base_url=config.OLLAMA_BASE_URL,\n    model=config.LLM_MODEL,\n    temperature=config.chat_temperature,\n    top_k=config.chat_top_k,\n    num_ctx=config.chat_num_ctx,\n    repeat_penalty=config.chat_repeat_penalty,\n    seed=1\n)"
+  },
+  "chat_repeat_penalty": {
+    "description": "Ollama repeat_penalty for TrackedChatOllama answer generation. Higher values discourage repeated n-grams in answers; too high can hurt fluency. Applies only to the generation LLM path, not embeddings or the judge model.",
+    "schema": {
+      "domain_size": 1000,
+      "type": "float",
+      "range_norm": 0.4996614590687641,
+      "sample_values": [
+        0.9003643488640674,
+        1.1997244866679229,
+        1.4998209360145447
+      ]
+    },
+    "code": "# naiverag.py\nchat_repeat_penalty = 1.2\nllm = TrackedChatOllama(\n    ...,\n    repeat_penalty=config.chat_repeat_penalty,\n    seed=1\n)"
+  },
+  "chat_num_ctx": {
+    "description": "Ollama num_ctx for the chat/generation LLM. Bounds the prompt+context window available when answering with retrieved chunks. If num_ctx is too small relative to RETRIEVER_K * chunk length, context is truncated and answer quality drops; larger values raise VRAM/latency. Distinct from embedding_num_ctx.",
+    "schema": {
+      "domain_size": 995,
+      "type": "int",
+      "range_norm": 1.7628676466537527,
+      "sample_values": [
+        516.0,
+        4352.0,
+        8188.0
+      ]
+    },
+    "code": "# naiverag.py\nchat_num_ctx = 4096\nllm = TrackedChatOllama(\n    base_url=config.OLLAMA_BASE_URL,\n    model=config.LLM_MODEL,\n    temperature=config.chat_temperature,\n    top_k=config.chat_top_k,\n    num_ctx=config.chat_num_ctx,\n    repeat_penalty=config.chat_repeat_penalty,\n    seed=1\n)"
+  },
+  "chat_top_k": {
+    "description": "Ollama sampling top_k for chat generation via TrackedChatOllama. Restricts next-token candidates during answer decoding. This is NOT retrieval top-k (RETRIEVER_K) and NOT embedding sampling top_k (embedding_top_k). Interacts with chat_temperature to control answer diversity.",
+    "schema": {
+      "domain_size": 90,
+      "type": "int",
+      "range_norm": 1.6330274929719726,
+      "sample_values": [
+        10.0,
+        54.5,
+        99.0
+      ]
+    },
+    "code": "# naiverag.py\nchat_top_k = 40\nllm = TrackedChatOllama(\n    base_url=config.OLLAMA_BASE_URL,\n    model=config.LLM_MODEL,\n    temperature=config.chat_temperature,\n    top_k=config.chat_top_k,  # generation sampling, NOT retriever k\n    num_ctx=config.chat_num_ctx,\n    repeat_penalty=config.chat_repeat_penalty,\n    seed=1\n)"
+  },
+  "RETRIEVER_K": {
+    "description": "Retrieval top-k: how many nearest chunks vectorstore.as_retriever returns per query via search_kwargs={'k': ...}. This is NOT the Ollama sampling top_k (*-top_k). Larger k feeds more context into the chat LLM (higher recall, more tokens/latency, more noise); too-small k can drop the gold passage and hurt answer metrics.",
+    "schema": {
+      "domain_size": 9,
+      "type": "int",
+      "range_norm": 1.599999680000064,
+      "sample_values": [
+        1.0,
+        5.0,
+        9.0
+      ]
+    },
+    "code": "# naiverag.py\nRETRIEVER_K = 10\nretriever = vectorstore.as_retriever(\n    search_type='similarity',\n    search_kwargs={'k': config.RETRIEVER_K}\n)"
+  }
+}

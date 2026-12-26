@@ -1,0 +1,431 @@
+RAG system,Option,Configuration bug numbers,Cross-stage effects,Value type,Boundary-related
+DocsGPT,LLM_NAME,"1699, 800, 833, 945",Yes,Non-numerical,
+DocsGPT,retriever,1313,Yes,Non-numerical,
+DocsGPT,isNoneDoc,948,Yes,Non-numerical,
+DocsGPT,api_key,938,Yes,Non-numerical,
+DocsGPT,url,932,No,Non-numerical,
+DocsGPT,VECTOR_STORE,884,No,Non-numerical,
+DocsGPT,OPENAI_API_BASE,"276, 562",Yes,Non-numerical,
+DocsGPT,chunk_size,55,No,Numerical,Inconclusive
+DB-GPT,chat_mode,"2437, 2689, 2694, 2697, 2728, 2766, 2849",Yes,Non-numerical,
+DB-GPT,input_variables,2846,Yes,Non-numerical,
+DB-GPT,rag.storage.vector.type,"2418, 2422, 2458, 2468, 2576, 2595, 2637, 2714, 2751, 2764, 2809",Yes,Non-numerical,
+DB-GPT,rag.storage.graph.type,"2710, 2751, 2809",No,Non-numerical,
+DB-GPT,rag.storage.full_text.type,2809,No,Non-numerical,
+DB-GPT,profile.system_prompt_template,2777,No,Non-numerical,
+DB-GPT,profile.constraints,2777,No,Non-numerical,
+DB-GPT,agent_name: DataScientist,2741,Yes,Non-numerical,
+DB-GPT,agent_name: Summarizer,2741,Yes,Non-numerical,
+DB-GPT,language: zh,2728,No,Non-numerical,
+DB-GPT,models.rerankers,"2636, 2718",Yes,Non-numerical,
+DB-GPT,stream,"2439, 2697",No,Non-numerical,
+DB-GPT,prompt_code,2694,No,Non-numerical,
+DB-GPT,max_chunks_once_load,2607,No,Numerical,Yes
+DB-GPT,max_threads,2607,No,Numerical,No
+DB-GPT,agent.resource,2562,Yes,Non-numerical,
+DB-GPT,metadata_storage.type,2562,Yes,Non-numerical,
+DB-GPT,llm.provider,2554,No,Non-numerical,
+DB-GPT,space_name,2495,No,Non-numerical,
+DB-GPT,schema_retrieve_top_k,2475,Yes,Numerical,Yes
+DB-GPT,TuGraphStoreConfig,2469,Yes,Non-numerical,
+DB-GPT,awel_flow_template,"2418, 2444",No,Non-numerical,
+DB-GPT,storage_type,2417,No,Non-numerical,
+DB-GPT,vector_type,2400,No,Non-numerical,
+DB-GPT,agent_name,2399,No,Non-numerical,
+DB-GPT,resources,2391,Yes,Non-numerical,
+DB-GPT,rerank_model,2344,No,Non-numerical,
+DB-GPT,rag.storage.graph.type: TuGraph,2321,No,Non-numerical,
+DB-GPT,rag.storage.vector.type: Milvus,2321,No,Non-numerical,
+DB-GPT,team_mode,2288,No,Non-numerical,
+DB-GPT,service.web.database.type: sqlite,2287,No,Non-numerical,
+DB-GPT,llm.provider: proxy/zhipu,2284,Yes,Non-numerical,
+DB-GPT,http_proxy,2284,Yes,Non-numerical,
+DB-GPT,https_proxy,2284,Yes,Non-numerical,
+DB-GPT,rag.storage.vector.type = chroma,2224,Yes,Non-numerical,
+DB-GPT,MESSAGES_KEEP_START_ROUNDS,"2206, 2219",No,Numerical,Yes
+DB-GPT,MESSAGES_KEEP_END_ROUNDS,"2206, 2219",No,Numerical,Yes
+DB-GPT,rag.storage.graph,2214,No,Non-numerical,
+DB-GPT,service.web.database,"2163, 2184",No,Non-numerical,
+DB-GPT,ToolAssistantAgent.profile.write_memory_template,2136,No,Non-numerical,
+DB-GPT,llm.provider: proxyllm,2068,Yes,Non-numerical,
+DB-GPT,models.llms[].concurrency,2068,Yes,Numerical,Inconclusive
+DB-GPT,storage_type: Knowledge Graph,"1581, 1707, 2065",Yes,Non-numerical,
+DB-GPT,metadata_storage,2065,Yes,Non-numerical,
+DB-GPT,rag.storage.full_text.type: ElasticSearch,1990,No,Non-numerical,
+DB-GPT,knowledge_space.domain_type: Normal,1751,Yes,Non-numerical,
+DB-GPT,embedding_model: proxy_tongyi,1748,No,Non-numerical,
+DB-GPT,llm_model: glm-4-9b-chat,1714,Yes,Non-numerical,
+DB-GPT,GRAPH_EXTRACT_PT_CN,1704,No,Non-numerical,
+DB-GPT,rag.storage.vector.type: Chroma,1669,No,Non-numerical,
+DB-GPT,chat_scene,1660,Yes,Non-numerical,
+DB-GPT,provider,1636,No,Non-numerical,
+DB-GPT,api_url,1636,No,Non-numerical,
+DB-GPT,model_name,1636,No,Non-numerical,
+DB-GPT,llm.provider: vllm,1600,Yes,Non-numerical,
+DB-GPT,LLM_MODEL,"252, 443, 561, 563, 644",No,Non-numerical,
+DB-GPT,VECTOR_STORE_TYPE,"1562, 655",No,Non-numerical,
+DB-GPT,vector_store_config,1546,Yes,Non-numerical,
+DB-GPT,index_name,1546,Yes,Non-numerical,
+DB-GPT,RerankModel,1523,No,Non-numerical,
+DB-GPT,rerank,1498,Yes,Non-numerical,
+DB-GPT,Rerank model,1498,Yes,Non-numerical,
+DB-GPT,db_name (pointing to a PostgreSQL DB),1459,Yes,Non-numerical,
+DB-GPT,db_schema_name: test,1459,Yes,Non-numerical,
+DB-GPT,provider: vllm,1441,No,Non-numerical,
+DB-GPT,LLM_MODEL: Meta-Llama-3-8B-Instruct,1441,No,Non-numerical,
+DB-GPT,db_type: postgresql,1426,Yes,Non-numerical,
+DB-GPT,db_type: mysql,"1389, 1390, 630",Yes,Non-numerical,
+DB-GPT,db_name: dbgpt_test,1390,Yes,Non-numerical,
+DB-GPT,db_type: clickhouse,"1352, 766",Yes,Non-numerical,
+DB-GPT,db_type: doris,1307,Yes,Non-numerical,
+DB-GPT,agent_mode: auto-plan,1243,Yes,Non-numerical,
+DB-GPT,chunk_strategy,1210,No,Non-numerical,
+DB-GPT,EMBEDDING_MODEL,1094,No,Non-numerical,
+DB-GPT,LLM_MODEL: gemini_proxyllm,1143,Yes,Non-numerical,
+DB-GPT,http_proxy (environmental),"1143, 617",Yes,Non-numerical,
+DB-GPT,keep_start_rounds,1116,No,Numerical,Yes
+DB-GPT,keep_end_rounds,1116,No,Numerical,Yes
+DB-GPT,QUANTIZE_8bit,1049,Yes,Non-numerical,
+DB-GPT,vector_store_type: chroma,1021,Yes,Non-numerical,
+DB-GPT,interaction_mode: ChatExcel,968,Yes,Non-numerical,
+DB-GPT,interaction_mode: ChatData,875,No,Non-numerical,
+DB-GPT,LLM_MODEL: chatgpt_proxyllm,867,No,Non-numerical,
+DB-GPT,MODEL_TYPE: vllm,821,No,Non-numerical,
+DB-GPT,LLM_MODEL: baichuan-13b,821,No,Non-numerical,
+DB-GPT,VECTOR_STORE_TYPE: milvus,800,Yes,Non-numerical,
+DB-GPT,LOCAL_DB_MANAGE,798,No,Non-numerical,
+DB-GPT,LLM_MODEL: tongyi_proxyllm,756,No,Non-numerical,
+DB-GPT,LANGUAGE,719,No,Non-numerical,
+DB-GPT,VECTOR_STORE_TYPE: Chroma,660,Yes,Non-numerical,
+DB-GPT,WEAVIATE_URL,655,No,Non-numerical,
+DB-GPT,MILVUS_URL,655,No,Non-numerical,
+DB-GPT,llama_cpp_model_path,"563, 644",No,Non-numerical,
+DB-GPT,MAX_GPU_MEMORY,597,Yes,Numerical,Yes
+RAGFlow,embedding_model.api_key,"4567, 8960",Yes,Non-numerical,
+RAGFlow,embedding_model.base_url,"3820, 8960",Yes,Non-numerical,
+RAGFlow,user_default_llm.default_models.chat_model,8467,No,Non-numerical,
+RAGFlow,chat_model,8909,No,Non-numerical,
+RAGFlow,[Missing] graphrag_timeout,8909,No,Numerical,Yes
+RAGFlow,chunking_method (NAIVE),"8719, 8804",No,Non-numerical,
+RAGFlow,[Missing] separate_tables_in_markdown,8804,No,Non-numerical,
+RAGFlow,chunking_method (general),8630,No,Non-numerical,
+RAGFlow,chunk_size,8630,No,Numerical,Inconclusive
+RAGFlow,filename_embd_weight,"7952, 8656",Yes,Numerical,No
+RAGFlow,task_page_size,8602,Yes,Numerical,No
+RAGFlow,--mcp-base-url (translated to --base_url),8588,No,Non-numerical,
+RAGFlow,knowledge_base.embedding_model,"5166, 8503",Yes,Non-numerical,
+RAGFlow,user_default_llm.factory,8467,No,Non-numerical,
+RAGFlow,important_kwd,8462,No,Non-numerical,
+RAGFlow,question_kwd,8462,No,Non-numerical,
+RAGFlow,embedding_model,"1159, 1835, 209, 2402, 2463, 8059, 8455",Yes,Non-numerical,
+RAGFlow,EMBEDDING_BATCH_SIZE,8443,Yes,Numerical,Yes
+RAGFlow,embedding_model (Qwen via OpenAI-API-Compatible),8443,Yes,Non-numerical,
+RAGFlow,keywords_similarity_weight,8419,Yes,Numerical,No
+RAGFlow,vector_similarity_weight,8419,Yes,Numerical,No
+RAGFlow,agent_workflow_start_node.parameter_type (kb vs. line),8369,No,Non-numerical,
+RAGFlow,embedding_model (SILICONFLOW),8360,No,Non-numerical,
+RAGFlow,llm.base_url,8297,No,Non-numerical,
+RAGFlow,llm.api_key,"6931, 8297",Yes,Non-numerical,
+RAGFlow,model_provider (NovitaAI),8227,Yes,Non-numerical,
+RAGFlow,api_key,8227,Yes,Non-numerical,
+RAGFlow,DOC_ENGINE,"6607, 8208",Yes,Non-numerical,
+RAGFlow,pagerank,8208,Yes,Numerical,Yes
+RAGFlow,model,"8143, 8189",Yes,Non-numerical,
+RAGFlow,知识图谱-实体归一化 (Knowledge Graph - Entity Normalization),8134,Yes,Non-numerical,
+RAGFlow,chunk_method,8109,No,Non-numerical,
+RAGFlow,PDF parser (layout_recognize),8109,No,Non-numerical,
+RAGFlow,model (qwen-vl-plus),8097,No,Non-numerical,
+RAGFlow,DataSet.name,8057,No,Non-numerical,
+RAGFlow,stream,8033,No,Non-numerical,
+RAGFlow,image2txt_model,7980,No,Non-numerical,
+RAGFlow,api_base,7980,No,Non-numerical,
+RAGFlow,parser_config,7952,Yes,Non-numerical,
+RAGFlow,agent_workflow.Retrieval.output,7908,No,Non-numerical,
+RAGFlow,invoke_timeout,7897,No,Numerical,Yes
+RAGFlow,graphrag.method,"6786, 6835, 7879",Yes,Non-numerical,
+RAGFlow,message_history_window_size,"1472, 7830",No,Numerical,Yes
+RAGFlow,delimiter,"5382, 7824",No,Non-numerical,
+RAGFlow,chunk_token_num,"7790, 7824",No,Numerical,Yes
+RAGFlow,rerank_model,"2231, 2552, 2575",No,Non-numerical,
+RAGFlow,llm.model_name,7791,No,Non-numerical,
+RAGFlow,exeSQL.loop,7725,No,Numerical,Yes
+RAGFlow,text2sql_model,7725,No,Non-numerical,
+RAGFlow,top_n,1340,No,Numerical,Yes
+RAGFlow,DB_TYPE (PostgreSQL),7644,No,Non-numerical,
+RAGFlow,page_size,7592,No,Numerical,Yes
+RAGFlow,id (of a chunk),7567,Yes,Non-numerical,
+RAGFlow,dataset_ids,"5839, 7347",No,Non-numerical,
+RAGFlow,document_ids,6752,Yes,Non-numerical,
+RAGFlow,similarity_threshold,6741,No,Numerical,Yes
+RAGFlow,OLLAMA_KEEP_ALIVE,7518,No,Numerical,Yes
+RAGFlow,num_ctx (context size),7518,No,Numerical,No
+RAGFlow,layout_recognize (Visual model detected),7466,No,Non-numerical,
+RAGFlow,MEM_LIMIT,7449,Yes,Numerical,Inconclusive
+RAGFlow,layout_recognize,7449,Yes,Non-numerical,
+RAGFlow,embedding type,7428,No,Non-numerical,
+RAGFlow,"parser_id: ""Table""",7412,Yes,Non-numerical,
+RAGFlow,parser_config.field_map,7412,Yes,Non-numerical,
+RAGFlow,"parser_config.layout_recognize: ""DeepDOC""",7387,No,Non-numerical,
+RAGFlow,"layout_recognize: ""DeepDOC""",7371,No,Non-numerical,
+RAGFlow,drop=True,7371,No,Non-numerical,
+RAGFlow,--mcp-host,"7249, 7321",No,Non-numerical,
+RAGFlow,--mcp-port,"7249, 7321",No,Non-numerical,
+RAGFlow,--mcp-base-url,"7249, 7321",No,Non-numerical,
+RAGFlow,--mcp-mode,"7249, 7321",No,Non-numerical,
+RAGFlow,--mcp-host-api-key,7321,No,Non-numerical,
+RAGFlow,"llm_id: ""Qwen-vl-plus""",7277,No,Non-numerical,
+RAGFlow,--mcp-script-path,7249,No,Non-numerical,
+RAGFlow,graphrag.use_graphrag,7198,Yes,Non-numerical,
+RAGFlow,"chunk_method: ""knowledge_graph""",7184,No,Non-numerical,
+RAGFlow,"kb_id: """"",7095,No,Non-numerical,
+RAGFlow,img2txt_id (vlm model),6945,Yes,Non-numerical,
+RAGFlow,graphrag.use_graphrag: true,"5575, 5600, 5761, 6066, 6308, 6570, 6624, 6653, 6786, 6803, 6835",Yes,Non-numerical,
+RAGFlow,llm_id (local model),6803,No,Non-numerical,
+RAGFlow,layout_recognize: true,6784,No,Non-numerical,
+RAGFlow,raptor.use_raptor: true,"5761, 6685",No,Non-numerical,
+RAGFlow,graphrag.resolution: true,"5575, 5600, 6570, 6653",No,Non-numerical,
+RAGFlow,graphrag.community: true,"5575, 6653",No,Non-numerical,
+RAGFlow,chunk_ids: [],6607,Yes,Non-numerical,
+RAGFlow,num_ctx,6584,No,Numerical,Yes
+RAGFlow,graphrag.entity_types,6570,No,Non-numerical,
+RAGFlow,stream: true,6491,No,Non-numerical,
+RAGFlow,llm_id (reasoning model),6491,No,Non-numerical,
+RAGFlow,llm.max_tokens,6308,No,Numerical,Yes
+RAGFlow,"DOC_ENGINE: ""elasticsearch""",6066,Yes,Non-numerical,
+RAGFlow,document_id,6031,No,Non-numerical,
+RAGFlow,"parser_id: ""DeepDOC""",5713,No,Non-numerical,
+RAGFlow,Begin component inputs,5418,No,Non-numerical,
+RAGFlow,parser_config.raptor.use_raptor,"3883, 4126, 5346",Yes,Non-numerical,
+RAGFlow,GRAPH_EXTRACTOR_MAX_WORKERS,5346,Yes,Numerical,Inconclusive
+RAGFlow,rerank_model.provider (Ollama),5261,Yes,Non-numerical,
+RAGFlow,rerank_model.name,"3700, 5261",Yes,Non-numerical,
+RAGFlow,parser_config.graphrag.use_graphrag,"4120, 4180, 4749, 4968",Yes,Non-numerical,
+RAGFlow,knowledge_graph.node_limit (hardcoded),4968,No,Numerical,Yes
+RAGFlow,knowledge_graph.edge_limit (hardcoded),4968,No,Numerical,Yes
+RAGFlow,knowledge_base.permission (team_sharing),4918,Yes,Non-numerical,
+RAGFlow,API:stream (false),4885,No,Non-numerical,
+RAGFlow,elasticsearch.script.max_compilations_rate (implicated),4749,No,Numerical,Yes
+RAGFlow,parser_config.layout_recognize (DeepDOC),"4230, 4331, 4664",No,Non-numerical,
+RAGFlow,DOC_ENGINE (infinity),"3596, 3623, 3679, 3696, 3729, 3811, 3910, 4109, 4120, 4141, 4160, 4163, 4164, 4647",Yes,Non-numerical,
+RAGFlow,infinity.image_version (in docker-compose),"3811, 4120, 4163, 4164, 4647",Yes,Non-numerical,
+RAGFlow,parser_id (paper),4633,No,Non-numerical,
+RAGFlow,"img2txt_id (e.g., glm-4v-flash)",4633,No,Non-numerical,
+RAGFlow,embedding_model.provider (Together.AI),4567,Yes,Non-numerical,
+RAGFlow,parser_id (qa),4464,No,Non-numerical,
+RAGFlow,user.default_llm_id,4379,No,Non-numerical,
+RAGFlow,user.default_embd_id,4379,No,Non-numerical,
+RAGFlow,parser_id = 'presentation',4189,No,Non-numerical,
+RAGFlow,infinity-sdk.version (in pyproject.toml),"4163, 4164",No,Non-numerical,
+RAGFlow,mysql.image_version (in docker-compose),4124,No,Non-numerical,
+RAGFlow,mysql_data (docker volume),4124,No,Non-numerical,
+RAGFlow,"parser_id (e.g., laws, book)",4003,No,Non-numerical,
+RAGFlow,parser_id (knowledge_graph),"3151, 3153, 3273, 3299, 3538, 3905",No,Non-numerical,
+RAGFlow,embedding_model.provider (OpenAI-API-Compatible via LiteLLM),3820,No,Non-numerical,
+RAGFlow,"embedding_model (e.g., voyage-3)",3816,Yes,Non-numerical,
+RAGFlow,embedding_model.name,3814,Yes,Non-numerical,
+RAGFlow,chat.dataset_ids,3772,No,Non-numerical,
+RAGFlow,rerank_model.provider (OpenAI-API-Compatible),3700,Yes,Non-numerical,
+RAGFlow,embd_id (Baichuan-Text-Embedding@BaiChuan),3657,No,Non-numerical,
+RAGFlow,SDK:session.ask(stream=False),3570,Yes,Non-numerical,
+RAGFlow,llm_factory (Cohere vs. cohere),3384,No,Non-numerical,
+RAGFlow,llm_id (Anthropic model),"3263, 3308",Yes,Non-numerical,
+RAGFlow,user_management (multiple accounts),3253,No,Non-numerical,
+RAGFlow,RAGFLOW_IMAGE (dev-slim),3173,Yes,Non-numerical,
+RAGFlow,"embedding_model (implicated, possibly Cohere reranker used as embedder)",2997,Yes,Non-numerical,
+RAGFlow,llm_id (OpenAI model),2948,No,Non-numerical,
+RAGFlow,llm_factory,"1726, 1968, 2270, 2359, 2506, 2720, 2749, 2794",No,Non-numerical,
+RAGFlow,model_type,2794,No,Non-numerical,
+RAGFlow,model_name,"2270, 2506, 2720, 2749",No,Non-numerical,
+RAGFlow,api_version,2749,No,Non-numerical,
+RAGFlow,STORAGE_IMPL=AZURE_SAS (environment variable),2739,No,Non-numerical,
+RAGFlow,azure.container_url (in service_conf.yaml),2739,No,Non-numerical,
+RAGFlow,azure.sas_token (in service_conf.yaml),2739,No,Non-numerical,
+RAGFlow,agent.dsl.components[].downstream (rewrite -> retrieval connection),2545,Yes,Non-numerical,
+RAGFlow,embedding_model_provider,"2402, 2463",No,Non-numerical,
+RAGFlow,batch_size,2402,No,Numerical,Yes
+RAGFlow,refine_multiturn,2362,Yes,Non-numerical,
+RAGFlow,knowledge_graph_creation,2270,No,Non-numerical,
+RAGFlow,rerank_model_provider,2231,No,Non-numerical,
+RAGFlow,parser_config.layout_recognize (when using vision models),2198,No,Non-numerical,
+RAGFlow,"llm_id (CV model, e.g., 'glm-4v@ZHIPU-AI')",2198,No,Non-numerical,
+RAGFlow,parser_config.graphrag.use_graphrag = true,2085,Yes,Non-numerical,
+RAGFlow,llm_id (chat model for knowledge graph generation),2085,Yes,Non-numerical,
+RAGFlow,chunk_method: knowledge_graph,1861,No,Non-numerical,
+RAGFlow,llm_name,1968,No,Non-numerical,
+RAGFlow,"embedding_model (e.g., 'text-embedding-3-small@OpenAI')",1958,No,Non-numerical,
+RAGFlow,llm_factory: LocalAI,1848,Yes,Non-numerical,
+RAGFlow,base_url,"1402, 1848",Yes,Non-numerical,
+RAGFlow,parser_id: knowledge_graph,1800,No,Non-numerical,
+RAGFlow,llm_factory: Ollama,"1769, 477, 834, 980",Yes,Non-numerical,
+RAGFlow,top_p,1769,No,Numerical,No
+RAGFlow,model_type: vision2text,1726,No,Non-numerical,
+RAGFlow,parser: General,"1407, 1704, 651",No,Non-numerical,
+RAGFlow,parser: Book,"1627, 963",No,Non-numerical,
+RAGFlow,llm_factory: Xinference,1522,Yes,Non-numerical,
+RAGFlow,model_type: rerank,1522,Yes,Non-numerical,
+RAGFlow,model_name: bge-reranker-v2-m3,1522,Yes,Non-numerical,
+RAGFlow,parser: Table,1475,No,Non-numerical,
+RAGFlow,parser: Law,1407,No,Non-numerical,
+RAGFlow,llm_factory: Azure-OpenAI,1402,No,Non-numerical,
+RAGFlow,top_k,1395,No,Numerical,Yes
+RAGFlow,embedding_model: BAAI/bge-large-zh-v1.5,1288,Yes,Non-numerical,
+RAGFlow,rerank_model: BAAI/bge-reranker-v2-m3,1288,Yes,Non-numerical,
+RAGFlow,parser: Presentation,1210,No,Non-numerical,
+RAGFlow,embedding_model_provider: Tongyi-Qianwen,994,No,Non-numerical,
+RAGFlow,embedding_model: text-embedding-v2,994,No,Non-numerical,
+RAGFlow,rerank_model: maidalun1020/bce-reranker-base_v1,991,No,Non-numerical,
+RAGFlow,use_raptor,922,No,Non-numerical,
+RAGFlow,chunk_method: Book,509,No,Non-numerical,
+RAGFlow,parser: Paper,502,No,Non-numerical,
+RAGFlow,chunk_method: Laws,"423, 436",No,Non-numerical,
+RAGFlow,llm: ChatGLM,265,No,Non-numerical,
+FastGPT,customPdfParse,4906,No,Non-numerical,
+FastGPT,rerankModel,"3694, 4255",Yes,Non-numerical,
+FastGPT,stream,"2918, 4840",No,Non-numerical,
+FastGPT,usedInClassify,4829,Yes,Non-numerical,
+FastGPT,maxRunToolTimes,4481,No,Numerical,No
+FastGPT,llmModels,"1038, 1253, 3705, 4034",No,Non-numerical,
+FastGPT,toolChoice,"1449, 1532, 1596, 1668, 1811, 1823, 2899",No,Non-numerical,
+FastGPT,searchMode,3695,Yes,Non-numerical,
+FastGPT,maxContext,"2770, 2780",No,Numerical,Inconclusive
+FastGPT,向量数据库类型 (Vector Database Type),2895,Yes,Non-numerical,
+FastGPT,functionCall,"1449, 1532, 1596, 1668, 1811, 1823",No,Non-numerical,
+FastGPT,llmModels[].model,1700,No,Non-numerical,
+FastGPT,usedInToolCall,"1668, 1811, 1823",No,Non-numerical,
+FastGPT,scheduleTrigger,1772,No,Non-numerical,
+FastGPT,model,"1596, 1719",No,Non-numerical,
+FastGPT,pluginModule (workflow node),1704,No,Non-numerical,
+FastGPT,temperature,1700,No,Numerical,Yes
+FastGPT,maxTemperature,1700,No,Numerical,Yes
+FastGPT,model (for content extraction),1532,No,Non-numerical,
+FastGPT,ifElseNode (as loop controller),1571,No,Non-numerical,
+FastGPT,model (for tool calling),1449,No,Non-numerical,
+FastGPT,llmModels.model,760,No,Non-numerical,
+FastGPT,reRankModels,961,No,Non-numerical,
+FastGPT,usingReRank (enable/disable flag),776,No,Non-numerical,
+FastGPT,similarity (minimum relevance score),776,No,Numerical,Yes
+FastGPT,rerankModel (rerank model configuration),776,No,Non-numerical,
+FastGPT,llmModels.defaultConfig.top_p,760,No,Numerical,Yes
+FastGPT,ReRankModels,652,No,Non-numerical,
+FastGPT,chunkSize,515,No,Numerical,Yes
+FastGPT,overlapRatio,515,No,Numerical,Yes
+FastGPT,functionCall (in model config),338,Yes,Non-numerical,
+Obsidian-copilot,maxTokens,1591,No,Numerical,Yes
+Obsidian-copilot,defaultModelKey,"1392, 1596",No,Non-numerical,
+Obsidian-copilot,embeddingModelKey,"1011, 1596, 640",No,Non-numerical,
+Obsidian-copilot,topP,1591,No,Numerical,No
+Obsidian-copilot,thinking,1591,No,Non-numerical,
+Obsidian-copilot,thinking.budget_tokens,1591,No,Numerical,Yes
+Obsidian-copilot,enableAutocomplete,1563,Yes,Non-numerical,
+Obsidian-copilot,enableWordCompletion,1563,Yes,Non-numerical,
+Obsidian-copilot,enableCustomPromptTemplating,1422,Yes,Non-numerical,
+Obsidian-copilot,embeddingBatchSize,1011,No,Numerical,Yes
+Obsidian-copilot,azureOpenAIApiInstanceName,1247,No,Non-numerical,
+Obsidian-copilot,azureOpenAIApiDeploymentName,1247,No,Non-numerical,
+Obsidian-copilot,temperature,"1233, 37",No,Numerical,Yes
+Obsidian-copilot,context,1233,No,Numerical,Yes
+Obsidian-copilot,disableIndexOnMobile,"739, 822",No,Non-numerical,
+Obsidian-copilot,name,609,Yes,Non-numerical,
+Obsidian-copilot,provider,609,Yes,Non-numerical,
+Obsidian-copilot,openAIApiKey,118,Yes,Non-numerical,
+Obsidian-copilot,userSystemPrompt,"104, 670",No,Non-numerical,
+Obsidian-copilot,CHUNK_SIZE,640,No,Numerical,Yes
+Obsidian-copilot,defaultChainType,475,Yes,Non-numerical,
+Obsidian-copilot,indexVaultToVectorStore,475,Yes,Non-numerical,
+Obsidian-copilot,openAIProxyBaseUrl,"360, 461",Yes,Non-numerical,
+Obsidian-copilot,useOpenAILocalProxy,"360, 461",Yes,Non-numerical,
+GraphRAG,skip_workflows,793,Yes,Non-numerical,
+GraphRAG,method: drift,1970,No,Non-numerical,
+GraphRAG,global_search.reduce_max_length,1936,No,Numerical,No
+GraphRAG,prompt_tune.language,1876,No,Non-numerical,
+GraphRAG,embed_text.batch_size,1825,No,Numerical,Yes
+GraphRAG,community_level,1804,No,Numerical,No
+GraphRAG,max_tokens,"1725, 383",Yes,Numerical,Yes
+GraphRAG,streaming,1725,No,Non-numerical,
+GraphRAG,default_chat_model.model,"1710, 1715",No,Non-numerical,
+GraphRAG,llm.model,"1472, 1673",Yes,Non-numerical,
+GraphRAG,query_method: drift,1642,Yes,Non-numerical,
+GraphRAG,vector_store.type: azure_ai_search,1642,Yes,Non-numerical,
+GraphRAG,llm.requests_per_minute,1620,Yes,Numerical,Yes
+GraphRAG,llm.tokens_per_minute,"1620, 367, 379",Yes,Numerical,Yes
+GraphRAG,embeddings.llm.requests_per_minute,1620,Yes,Numerical,Yes
+GraphRAG,embeddings.llm.tokens_per_minute,1620,Yes,Numerical,Yes
+GraphRAG,entity_extraction.strategy.type: nltk,1601,No,Non-numerical,
+GraphRAG,embeddings.llm.type,"466, 492",Yes,Non-numerical,
+GraphRAG,storage.type: blob,1538,No,Non-numerical,
+GraphRAG,cache.type: blob,1538,No,Non-numerical,
+GraphRAG,chunks.overlap,"1506, 55",No,Numerical,Yes
+GraphRAG,encoding_model,1499,No,Non-numerical,
+GraphRAG,llm.api_base,"1472, 1481, 466, 492",Yes,Non-numerical,
+GraphRAG,drift_search.drift_k_followups,1432,No,Numerical,Yes
+GraphRAG,query.method,"1367, 1430",No,Non-numerical,
+GraphRAG,query.streaming,1430,No,Non-numerical,
+GraphRAG,retrieval mode,"1410, 1417",Yes,Non-numerical,
+GraphRAG,cluster_graph.max_cluster_size,"1208, 1410",Yes,Numerical,No
+GraphRAG,update_index_storage.type,1390,No,Non-numerical,
+GraphRAG,update_index_storage.base_dir,1390,No,Non-numerical,
+GraphRAG,chunks.size,1382,No,Numerical,Inconclusive
+GraphRAG,llm.model_supports_json,1367,No,Non-numerical,
+GraphRAG,embeddings.vector_store.type,"1355, 676, 770",Yes,Non-numerical,
+GraphRAG,search.method,1335,Yes,Non-numerical,
+GraphRAG,llm.type,"1173, 466, 492, 796",Yes,Non-numerical,
+GraphRAG,input.base_dir,"1136, 1137",No,Non-numerical,
+GraphRAG,--config,"1135, 489",No,Non-numerical,
+GraphRAG,embeddings.llm.batch_size,1080,No,Numerical,Yes
+GraphRAG,embeddings.llm.batch_max_tokens,1080,No,Numerical,Yes
+GraphRAG,prompt_tune,946,No,Non-numerical,
+GraphRAG,--emit,871,No,Non-numerical,
+GraphRAG,local_search.max_tokens,813,No,Numerical,Yes
+GraphRAG,local_search.community_prop,813,No,Numerical,Yes
+GraphRAG,storage.type,789,Yes,Non-numerical,
+GraphRAG,storage.connection_string,789,Yes,Non-numerical,
+GraphRAG,storage.container_name,789,Yes,Non-numerical,
+GraphRAG,claim_extraction.enabled,776,No,Non-numerical,
+GraphRAG,embeddings.vector_store.db_uri,770,Yes,Non-numerical,
+GraphRAG,--overlay-defaults,"489, 676",Yes,Non-numerical,
+GraphRAG,community_reports.max_input_length,674,Yes,Numerical,Yes
+GraphRAG,community_reports.max_length,674,Yes,Numerical,No
+GraphRAG,entity_extraction.max_gleanings,"613, 615",No,Numerical,Yes
+GraphRAG,claim_extraction.max_gleanings,613,No,Numerical,Yes
+GraphRAG,storage.base_dir,599,Yes,Non-numerical,
+GraphRAG,reporting.base_dir,599,Yes,Non-numerical,
+GraphRAG,llm.api_key,466,Yes,Non-numerical,
+GraphRAG,embeddings.llm.api_key,466,Yes,Non-numerical,
+GraphRAG,tokens_per_minute,383,Yes,Numerical,Yes
+GraphRAG,requests_per_minute,383,Yes,Numerical,Yes
+GraphRAG,community_reports.llm,379,No,Non-numerical,
+HippoRAG,llm_model_name,123,No,Non-numerical,
+HippoRAG,embedding_model_name,123,No,Non-numerical,
+HippoRAG,openie_mode,123,No,Non-numerical,
+HippoRAG,embedding_name,76,No,Non-numerical,
+HippoRAG,retriever,31,Yes,Non-numerical,
+HippoRAG,llm_model,31,Yes,Non-numerical,
+Quivr,stream,2794,No,Non-numerical,
+Quivr,LLAMA_CLOUD_API_KEY,2784,No,Non-numerical,
+Quivr,pool_pre_ping,2782,No,Non-numerical,
+Quivr,pool_recycle,2782,No,Numerical,Yes
+Quivr,pool_size,2782,No,Numerical,Yes
+Quivr,expire_on_commit,2782,No,Non-numerical,
+Quivr,autoflush,2782,No,Non-numerical,
+Quivr,OLLAMA_API_BASE_URL,"2056, 2204, 2263, 2267, 2270, 2356, 2486, 2631, 2777",Yes,Non-numerical,
+Quivr,model,"2056, 2204, 2270, 2631, 2777",Yes,Non-numerical,
+Quivr,EMBEDDING_DIM,2777,No,Numerical,Inconclusive
+Quivr,embedding_config,2486,No,Non-numerical,
+Quivr,OPENAI_API_KEY,2384,Yes,Non-numerical,
+Quivr,TELEMETRY_ENABLED,2384,Yes,Non-numerical,
+Quivr,EMBEDDING_MODEL,"2263, 2267, 2356",Yes,Non-numerical,
+Quivr,max_tokens,1690,No,Numerical,Yes
+Quivr,streaming,1553,No,Non-numerical,
+Quivr,status,1392,No,Non-numerical,
+Quivr,BATCH_SIZE,502,No,Numerical,Yes
+PrivateGPT,MODEL_N_CTX,"1044, 218, 466, 566, 943",Yes,Numerical,Yes
+PrivateGPT,TARGET_SOURCE_CHUNKS,"1044, 466, 566",Yes,Numerical,Yes
+PrivateGPT,chunk_size,"1040, 218, 990",No,Numerical,Yes
+PrivateGPT,vectorstore.database,"1040, 869, 990",No,Non-numerical,
+PrivateGPT,MODEL_PATH,567,No,Non-numerical,
+PrivateGPT,n_gpu_layers,931,Yes,Numerical,Yes
+PrivateGPT,n_ctx,"844, 931",Yes,Numerical,Yes
+PrivateGPT,max_tokens,"844, 918",Yes,Numerical,No
+PrivateGPT,MODEL_TYPE,567,No,Non-numerical,
+PrivateGPT,n_threads,"316, 538",No,Numerical,Yes
+PrivateGPT,embedding_hf_model_name,220,Yes,Non-numerical,
