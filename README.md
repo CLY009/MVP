@@ -4,6 +4,8 @@ MVP prioritizes configuration tests for retrieval-augmented generation systems. 
 
 ## Start here
 
+See [Configuration testing oracles](MVP/oracles.md) for the five checks, their thresholds and worked examples from LightRAG and NaiveRAG.
+
 Run the commands from this directory with Python 3.12. The first two commands use only the standard library.
 
 ```sh
